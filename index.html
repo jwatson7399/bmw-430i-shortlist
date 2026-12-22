@@ -275,7 +275,7 @@ function slide(o){
   h+='<div class="cta"><a class="open" href="'+esc(o.url)+'" target="_blank" rel="noopener">Open Listing ('+esc(o.urlLabel||'link')+') &rarr;</a><button type="button" class="hob" data-act="handoff" data-id="'+esc(o.id)+'">Copy Handoff</button></div>';
   if(o.urlNote)h+='<p class="urlnote">'+esc(o.urlNote)+'</p>';
   h+='</div>';
-  h+='<details class="foot"><summary>How the estimates work</summary><p>Est. OTD is the asking price, plus a doc fee only where the listing price does not already include one, plus NJ sales tax of 6.625%, plus about $200 for title, registration and plates, plus the 0.4% NJ luxury surcharge on prices over $45,000. NJ collects the tax at registration for cars bought out of state. Carvana uses its own estimate shown above. Warranty dates assume an in-service date of June of the model year, 12,000 miles a year, and the CPO year of unlimited miles after factory cover ends. None of these are quotes. Get a written out-the-door price.</p></details>';
+  h+='<details class="foot"><summary>How the estimates work</summary><p>Est. OTD is the asking price, plus a doc fee only where the listing price does not already include one, plus NJ sales tax of 6.625%, plus about $200 for title, registration and plates. NJ adds a 0.4% luxury surcharge only on new cars priced at $45,000 or more. NJ collects the tax at registration for cars bought out of state. Carvana uses its own estimate shown above. Warranty dates assume an in-service date of June of the model year, 12,000 miles a year, and the CPO year of unlimited miles after factory cover ends. None of these are quotes. Get a written out-the-door price.</p></details>';
   h+='</div></article>';
   return h;
 }

@@ -617,7 +617,7 @@
     "askNote": "List price $39,825 plus a $175 doc fee = $40,000 dealer total.",
     "otd": 42850,
     "payment": 657,
-    "otdNote": "Estimate from the hub sheet. Includes the $175 doc fee. No NJ 0.4% luxury surcharge because the price is under $45,000. Est. financed after $10,000 down: $32,850 (Estimate).",
+    "otdNote": "Estimate from the hub sheet. Includes the $175 doc fee. Est. financed after $10,000 down: $32,850 (Estimate).",
     "packages": [
       "M Sport Package",
       "Shadowline Package: Extended Shadowline Trim, Black Mirror Caps, M Shadowline Lights",
@@ -2005,7 +2005,7 @@
     "otdHigh": 36950,
     "paymentLow": 534,
     "paymentHigh": 539,
-    "otdNote": "Estimate: 6.625% NJ sales tax on $34,080 is about $2,258, plus an estimated $400 to $600 for NJ title, registration and doc fees. No NJ 0.4% luxury surcharge because the price is under $45,000.",
+    "otdNote": "Estimate: 6.625% NJ sales tax on $34,080 is about $2,258, plus an estimated $400 to $600 for NJ title, registration and doc fees.",
     "packages": [
       "Convenience Package",
       "Heated front seats",
