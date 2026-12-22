@@ -599,7 +599,7 @@
     "dealer": "Wide World BMW",
     "location": "Spring Valley, NY",
     "distance": "About 30 mi from Jersey City (Estimate)",
-    "miles": 22251,
+    "miles": 22250,
     "drive": "xDrive",
     "ext": "Black Sapphire Metallic",
     "int": "Cognac Perforated Sensatec",
@@ -631,11 +631,10 @@
     ],
     "flags": [
       "Carfax shows damage reported 2/12/2025. No details are given, and no airbag deployment or total loss is reported. Carfax suggests a collision inspection. Damage details are Unconfirmed.",
-      "Open recall 26V-438 (engine starter). Carfax says the remedy is not available yet for this VIN.",
-      "Mileage mismatch: the dealer page and visor.vin show 20,250 mi, while Carfax shows 22,251 mi (Carfax figure used here)."
+      "Open recall 26V-438 (engine starter). Carfax says the remedy is not available yet for this VIN."
     ],
     "activity": "Listed 12/22/26 on visor.vin (listed today as of 12/22). Stock NWWB26134A. Dealer phone (845) 425-2600.",
-    "notes": "Under the $43k target, with the desired factory black trim. Clear the three flags first. Photos are the listing photos from visor.vin for this VIN; the door-jamb photo shows VIN WBA73AV05RFS96242.",
+    "notes": "Under the $43k target, with the desired factory black trim. The dealer confirmed 22,250 miles on 12/22 and corrected the listing. Clear the two flags first. Photos are the listing photos from visor.vin for this VIN; the door-jamb photo shows VIN WBA73AV05RFS96242.",
     "vin": "WBA73AV05RFS96242",
     "url": "https://www.wideworldofcarsbmw.com/inventory/certified-used-2024-bmw-4-series-430i-xdrive-gran-coupe-awd-4d-hatchback-wba73av05rfs96242/",
     "urlLabel": "Wide World BMW",
