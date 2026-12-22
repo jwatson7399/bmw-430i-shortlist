@@ -361,7 +361,7 @@
     "id": "tulley-2025",
     "rank": 3,
     "source": "cpo",
-    "status": "standout",
+    "status": "flag",
     "year": 2025,
     "title": "2025 BMW 430i xDrive Gran Coupe",
     "dealer": "Tulley BMW of Manchester",
@@ -382,24 +382,33 @@
       "Driving Assistance Package",
       "Parking Assistance Package",
       "Heated steering wheel",
-      "New tires, per the seller",
-      "No M Sport listed"
+      "New tires, per the seller (Unconfirmed, see flags)",
+      "Head-up display (HUD)",
+      "3D cameras",
+      "Active Cruise Control",
+      "No M Sport, silver window trim (window sticker)"
     ],
     "harmanKardon": "Yes",
     "mSport": "Not listed",
     "warranty": [
-      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
-      "Est. BMW factory cover (4 years / 50,000 miles) runs to about May 2029 (reaches the 50,000-mile limit first).",
-      "Est. CPO extension (1 more year, unlimited miles) runs to about May 2030, roughly 39 months from a Feb 2027 purchase."
+      "BMW Certified Pre-Owned (CPO). In-service date 4/12/2025, confirmed on the BMW checklist.",
+      "BMW factory cover (4 years / 50,000 miles) runs to April 2029 or 50,000 miles, whichever comes first.",
+      "CPO extension (1 more year, unlimited miles) runs to about April 2030 (Estimate), roughly 38 months from a Feb 2027 purchase."
     ],
     "history": [
-      "No accidents reported",
-      "1 owner (Carfax 1-owner, per the seller)",
-      "Personal use"
+      "No accidents or damage per Carfax 12/22/26",
+      "1 owner, personal use, New Hampshire",
+      "No open recalls per Carfax 12/22/26",
+      "Serviced 12/2025, 3/2026 and 9/2026. Two tires replaced at 10,065 mi.",
+      "2 keys"
     ],
-    "flags": [],
+    "flags": [
+      "BMW checklist (11/17/26) marked three items as not meeting certified requirements: dent in the front right door, puncture in the right rear tire, streaking front wipers. The form says these must be fixed before certification. Repairs are Unconfirmed.",
+      "Tires measured 3 to 4 mm at that inspection (checklist minimum is 3 mm). The ad says new tires, so they may have been replaced since. Ask for the repair order.",
+      "Mileage: the checklist shows 23,125 mi after the road test, while the listing shows 22,971."
+    ],
     "activity": "Listed 11/16/26 (33 days). 2 price drops totaling $3,621 (12/12 and 12/17).",
-    "notes": "Newest and best equipped under $40k, but the farthest drive. Update Dec 22, 2026, from dealer email (Christopher Olsen, 603-206-2185): (1) The dealer requires in-house financing (BMW Financial Services or its other lenders), so an outside credit union or third-party loan cannot be used. Rate and early payoff terms are Unconfirmed. (2) They give a 20-day temporary plate, but registration typically takes 25 to 45 days, so there could be a gap of roughly 5 to 25 days (Estimate) when the car cannot be driven. Whether the temporary plate can be extended is Unconfirmed. (3) Signing must be done in person, there is no shipping, and a non-refundable deposit is only allowed if you visit within 3 days with a finalized deal.",
+    "notes": "Well equipped and under $40k, but the farthest drive. Original sticker $56,845. From dealer emails Dec 22, 2026: (1) In-house financing is required. The dealer quotes roughly 6 to 7% for top-tier credit, with no prepayment penalty. (2) The 20-day temporary plate cannot be extended, and registration typically takes 25 to 45 days, so there could be roughly 5 to 25 days (Estimate) when the car cannot be driven. (3) Signing must be done in person, there is no shipping, and a non-refundable deposit is only allowed if you visit within 3 days with a finalized deal. (4) The dealer is not aware of any paintwork.",
     "vin": "WBA33FB05SFU61650",
     "url": "https://www.cars.com/vehicledetail/387c3532-d050-4168-935e-741b30204a6f/",
     "urlLabel": "Cars.com",
@@ -585,7 +594,8 @@
         "fit": "cover"
       }
     ],
-    "lci": "LCI refresh"
+    "lci": "LCI refresh",
+    "flagLabel": "Inspection repairs unconfirmed"
   },
   {
     "id": "wideworld-2024",
