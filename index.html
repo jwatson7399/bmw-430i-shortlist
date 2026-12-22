@@ -472,7 +472,7 @@ function openLightbox(id,gal){
 function closeLightbox(){
   if(!lb.o)return;
   $('lb').hidden=true;
-  if(lb.gal&&document.body.contains(lb.gal))setPhoto(lb.gal,lb.i);
+  if(lb.gal&&document.body.contains(lb.gal)){if(lb.gal.__setPhoto)lb.gal.__setPhoto(lb.i);else setPhoto(lb.gal,lb.i);}
   $('lbtrack').innerHTML='';lb.o=null;
 }
 $('lbtrack').addEventListener('scroll',function(){
@@ -532,7 +532,7 @@ document.addEventListener('keydown',function(e){
 });
 window.addEventListener('resize',function(){if(view==='card')goTo(idx,false);if(lb.o)lbScrollTo(lb.i,false);});
 window.addEventListener('orientationchange',function(){setTimeout(function(){if(view==='card')goTo(idx,false);if(lb.o)lbScrollTo(lb.i,false);},250);});
-window.__handoff=handoffText;window.__data=DATA;
+window.__openLightbox=openLightbox;window.__handoff=handoffText;window.__data=DATA;
 function start(cars){
   DATA=Array.isArray(cars)?cars:[];
   window.__data=DATA;

@@ -22,6 +22,7 @@ var BASE={id:'new-430i',source:'new',status:'clean',year:2027,title:'New 2027 BM
   flags:['Baseline only. The price is a $59,700 build on the BMW site, not a quote. It assumes the build includes M Sport and black trim. New cars often qualify for a lower BMW loan rate than the one used here.'],photos:[]};
 CARS=CARS.concat([BASE]);
 
+var POS={};
 /* Facts the listings leave out. Trim color was read from the listing photos. A field on the car itself wins over this list. */
 var EXTRA={
   'tulley-2025':{inService:'2025-04',blackTrim:'No',hud:'Yes'},
@@ -125,7 +126,11 @@ st.textContent=
 '.h2h>div{max-width:760px;margin:0 auto}'+
 '.vs{position:sticky;top:0;z-index:3;background:var(--bg);display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:2px 0 8px}'+
 '.vs>div{min-width:0}.vs select{width:100%;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--tx);font-family:inherit;font-size:16px;font-weight:700;padding:0 8px}'+
-'.vp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.vp button{display:flex;flex-direction:column;align-items:stretch;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);text-align:left;min-width:0}'+
+'.vp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.vpc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);min-width:0}.vpc>button{flex:1;display:flex;flex-direction:column;align-items:stretch;padding:0;border:0;background:none;text-align:left;min-width:0}'+
+'.hg{position:relative}.hgt{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:#0a0e13}.hgt::-webkit-scrollbar{display:none}.hgt:focus-visible{outline:2px solid var(--blue,#5aa9ff);outline-offset:-2px}'+
+'.vp .hgt img{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;cursor:zoom-in}'+
+'.vp .hgc{position:absolute;left:8px;top:8px;padding:3px 8px;border-radius:99px;background:rgba(5,8,11,.72);color:#fff;font-size:12px;font-weight:700;pointer-events:none}'+
+'.hgn{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:48px;border:0;background:rgba(5,8,11,.55);color:#fff;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0 0 4px}.hgn.l{left:0;border-radius:0 10px 10px 0}.hgn.r{right:0;border-radius:10px 0 0 10px}'+
 '.vp img,.vp .np{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/2;object-fit:cover;background:#0a0e13;color:var(--mut);font-size:13px}'+
 '.vp span{display:block;padding:8px 10px;font-size:13px;line-height:1.35;color:var(--mut)}.vp b{color:var(--tx);display:block;font-size:14px}'+
 '.say{margin:14px 0 0;font-size:18px;line-height:1.35;font-weight:700;text-wrap:balance}.say small{display:block;font-size:14px;font-weight:500;color:var(--mut);margin-top:4px;line-height:1.45}'+
@@ -214,7 +219,10 @@ function duel(){
   var A=find(S.a),B=find(S.b);if(!A||!B)return;
   var x=calc(A),y=calc(B),na=esc(shortName(A)),nb=esc(shortName(B)),s=S.set,d=Math.abs(x.all-y.all),lo=x.all<y.all,yrs=s.term/12;
   function opts(id){return CARS.map(function(c){return '<option value="'+esc(c.id)+'"'+(c.id===id?' selected':'')+'>'+esc(shortName(c))+'</option>';}).join('');}
-  function pic(c){var p=c.photos&&c.photos[0];return '<button type="button" data-mc="car" data-id="'+esc(c.id)+'">'+(p?'<img alt="" src="'+esc(p.src)+'">':'<div class="np">'+(c===BASE?'New car baseline':'No photo')+'</div>')+'<span><b>'+esc(color(c))+'</b>'+(c===BASE?'Baseline, no card':esc(c.int)+' interior, '+num(c.miles)+' mi<br>See full details')+'</span></button>';}
+  function pic(c){var ps=c.photos||[],n=ps.length,k=Math.min(POS[c.id]||0,Math.max(0,n-1));
+    var top=n?'<div class="hg" data-id="'+esc(c.id)+'" data-i="'+k+'" data-n="'+n+'"><div class="hgt" tabindex="0" role="group" aria-label="'+esc(shortName(c))+' photos, swipe to see more">'+ps.map(function(p,q){return '<img alt="'+esc(p.alt||shortName(c)+' photo '+(q+1))+'" data-src="'+esc(p.src)+'" data-hg="full" draggable="false">';}).join('')+'</div><span class="hgc">'+(k+1)+' / '+n+'</span>'+(n>1?'<button type="button" class="hgn l" data-hg="prev" aria-label="Previous '+esc(shortName(c))+' photo">&lsaquo;</button><button type="button" class="hgn r" data-hg="next" aria-label="Next '+esc(shortName(c))+' photo">&rsaquo;</button>':'')+'</div>'
+      :'<div class="np">'+(c===BASE?'New car baseline':'No photo')+'</div>';
+    return '<div class="vpc">'+top+'<button type="button" data-mc="car" data-id="'+esc(c.id)+'"><span><b>'+esc(color(c))+'</b>'+(c===BASE?'Baseline, no card':esc(c.int)+' interior, '+num(c.miles)+' mi<br>See full details')+'</span></button></div>';}
   var hh=196/Math.max(x.all,y.all);
   var gain=[],other=lo?B:A,o=lo?y:x,ch=lo?A:B,q=lo?x:y;     /* what the dearer car gives back */
   if(trim(other)==='Yes'&&trim(ch)!=='Yes')gain.push('factory black trim');
@@ -257,7 +265,26 @@ function duel(){
     row('Seller',esc(A.dealer),esc(B.dealer),0,esc(A.location),esc(B.location))+
     row('Distance',esc(A.distance),esc(B.distance),0)+'</section>'+
   '<p class="fine" style="margin-top:18px;line-height:1.5">Estimates, not quotes. Uses '+usd(s.down)+' down, '+s.apr+'% for '+s.term+' months, '+num(s.miles)+' miles a year and '+usd(s.ins)+' a month for insurance on every car. The card payment figures use a simpler $20 per $1,000 rule, so they differ a little. Repair chance and upkeep are CarEdge averages for the 4 Series Coupe by age. Purchase month is '+when(0)+'. Start dates marked assumed use June of the model year.</p></div>';
+  hgInit();
 }
+/* Head to head photos: swipe, arrows, tap for full screen. The place in each car's set is kept while comparing. */
+function hgLoad(g,k){var im=g.querySelectorAll('.hgt img');for(var q=k-1;q<=k+2;q++)if(im[q]&&!im[q].getAttribute('src'))im[q].src=im[q].getAttribute('data-src');}
+function hgSet(g,k){g.setAttribute('data-i',k);POS[g.getAttribute('data-id')]=k;g.querySelector('.hgc').textContent=(k+1)+' / '+g.getAttribute('data-n');hgLoad(g,k);}
+function hgGo(g,k,smooth){var t=g.querySelector('.hgt'),n=+g.getAttribute('data-n'),wrap=k<0||k>=n;k=(k+n)%n;hgLoad(g,k);t.scrollTo({left:k*t.clientWidth,behavior:smooth&&!wrap?'smooth':'auto'});if(!smooth||wrap)hgSet(g,k);}
+function hgInit(){[].forEach.call(h2h.querySelectorAll('.hg'),function(g){
+  g.__setPhoto=function(k){hgGo(g,k,false);};
+  hgGo(g,+g.getAttribute('data-i'),false);
+  var raf=0,t=g.querySelector('.hgt');
+  /* a swipe that starts on an arrow should still turn the photo */
+  [].forEach.call(g.querySelectorAll('.hgn'),function(b){var p=null;
+    b.addEventListener('touchstart',function(e){p=e.touches.length===1?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
+    b.addEventListener('touchend',function(e){if(!p)return;var q=e.changedTouches[0],dx=q.clientX-p[0],dy=q.clientY-p[1];p=null;if(Math.abs(dx)>24&&Math.abs(dx)>Math.abs(dy)){e.preventDefault();hgGo(g,+g.getAttribute('data-i')+(dx<0?1:-1),true);}});
+  });
+  t.addEventListener('scroll',function(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;if(!t.clientWidth)return;var k=Math.max(0,Math.min(+g.getAttribute('data-n')-1,Math.round(t.scrollLeft/t.clientWidth)));if(k!==+g.getAttribute('data-i'))hgSet(g,k);});},{passive:true});
+});}
+h2h.addEventListener('click',function(e){var el=e.target.closest('[data-hg]');if(!el)return;var g=el.closest('.hg'),i=+g.getAttribute('data-i'),a=el.getAttribute('data-hg');
+  if(a==='full'){if(window.__openLightbox)window.__openLightbox(g.getAttribute('data-id'),g);}else hgGo(g,i+(a==='next'?1:-1),true);});
+window.addEventListener('resize',function(){[].forEach.call(h2h.querySelectorAll('.hg'),function(g){hgGo(g,+g.getAttribute('data-i'),false);});});
 h2h.addEventListener('change',function(e){var t=e.target;if(t.id!=='hA'&&t.id!=='hB')return;
   var k=t.id==='hA'?'a':'b',o=k==='a'?'b':'a',old=S[k];S[k]=t.value;if(S[o]===S[k])S[o]=old;save();duel();draw();var f=$(t.id);if(f)f.focus({preventScroll:true});});
 
