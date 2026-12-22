@@ -1,0 +1,2175 @@
+[
+  {
+    "id": "passport-2024",
+    "rank": 1,
+    "source": "cpo",
+    "status": "flag",
+    "flagLabel": "Prior use: non-personal",
+    "year": 2024,
+    "title": "2024 BMW 430i xDrive Gran Coupe",
+    "dealer": "Passport BMW",
+    "location": "Marlow Heights, MD",
+    "distance": "203 mi from Jersey City",
+    "miles": 27402,
+    "drive": "xDrive",
+    "ext": "Black Sapphire",
+    "int": "Black",
+    "asking": 39300,
+    "askNote": "Listing price on Cars.com",
+    "otd": 42104,
+    "payment": 642,
+    "otdNote": "Asking price includes an $800 doc fee.",
+    "packages": [
+      "Premium Package",
+      "Curved display with head-up display (HUD)"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2028 (4-year limit).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2029, roughly 28 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported",
+      "Multiple owners"
+    ],
+    "flags": [
+      "Non-personal use reported. That could be lease, fleet or rental, so confirm it is not a rental before going further."
+    ],
+    "activity": "Listed 10/29/26 (51 days). Price drops total $1,495, latest on 12/18.",
+    "notes": "Cheapest on paper, but it has a history flag. Do not buy until prior use is confirmed not to be a rental.",
+    "vin": "WBA73AV00RFT30829",
+    "url": "https://www.cars.com/vehicledetail/f2f7920a-a4df-4688-91f1-07523fd4cbce/",
+    "urlLabel": "Cars.com",
+    "photos": [
+      {
+        "src": "photos/passport-2024/01.jpg",
+        "thumb": "photos/passport-2024/t/01.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 1 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/02.jpg",
+        "thumb": "photos/passport-2024/t/02.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 2 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/03.jpg",
+        "thumb": "photos/passport-2024/t/03.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 3 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/04.jpg",
+        "thumb": "photos/passport-2024/t/04.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 4 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/05.jpg",
+        "thumb": "photos/passport-2024/t/05.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 5 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/06.jpg",
+        "thumb": "photos/passport-2024/t/06.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 6 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/07.jpg",
+        "thumb": "photos/passport-2024/t/07.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 7 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/08.jpg",
+        "thumb": "photos/passport-2024/t/08.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 8 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/09.jpg",
+        "thumb": "photos/passport-2024/t/09.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 9 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/10.jpg",
+        "thumb": "photos/passport-2024/t/10.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 10 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/11.jpg",
+        "thumb": "photos/passport-2024/t/11.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 11 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/12.jpg",
+        "thumb": "photos/passport-2024/t/12.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 12 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/13.jpg",
+        "thumb": "photos/passport-2024/t/13.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 13 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/14.jpg",
+        "thumb": "photos/passport-2024/t/14.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 14 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/15.jpg",
+        "thumb": "photos/passport-2024/t/15.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 15 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/16.jpg",
+        "thumb": "photos/passport-2024/t/16.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 16 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/17.jpg",
+        "thumb": "photos/passport-2024/t/17.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 17 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/18.jpg",
+        "thumb": "photos/passport-2024/t/18.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 18 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/19.jpg",
+        "thumb": "photos/passport-2024/t/19.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 19 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/20.jpg",
+        "thumb": "photos/passport-2024/t/20.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 20 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/21.jpg",
+        "thumb": "photos/passport-2024/t/21.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 21 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/22.jpg",
+        "thumb": "photos/passport-2024/t/22.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 22 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/23.jpg",
+        "thumb": "photos/passport-2024/t/23.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 23 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/24.jpg",
+        "thumb": "photos/passport-2024/t/24.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 24 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/25.jpg",
+        "thumb": "photos/passport-2024/t/25.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 25 of 26",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/passport-2024/26.jpg",
+        "thumb": "photos/passport-2024/t/26.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 26 of 26",
+        "fit": "cover"
+      }
+    ],
+    "lci": "pre-LCI"
+  },
+  {
+    "id": "brooklyn-2024",
+    "rank": 2,
+    "source": "cpo",
+    "status": "standout",
+    "year": 2024,
+    "title": "2024 BMW 430i xDrive Gran Coupe",
+    "dealer": "BMW of Brooklyn",
+    "location": "Brooklyn, NY",
+    "distance": "10 mi from Jersey City",
+    "miles": 13413,
+    "drive": "xDrive",
+    "ext": "Black Sapphire",
+    "int": "Tacora Red",
+    "asking": 39500,
+    "askNote": "Listing price",
+    "otd": 42503,
+    "payment": 650,
+    "otdNote": "Assumes a $175 NY doc fee.",
+    "packages": [
+      "10-speaker Hi-Fi audio (not Harman Kardon)",
+      "18 in wheels",
+      "No M Sport listed"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2028 (4-year limit).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2029, roughly 28 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported",
+      "1 owner",
+      "Personal use only",
+      "No open recalls"
+    ],
+    "flags": [],
+    "activity": "Days on lot not listed.",
+    "notes": "Closest to home and lowest miles under $40k. The dealer page shows 13,418 miles.",
+    "vin": "WBA73AV02RFS78863",
+    "url": "https://www.bmwofbrooklyn.com/viewdetails/cpo/wba73av02rfs78863/2024-bmw-4-series-hatchback",
+    "urlLabel": "BMW of Brooklyn",
+    "photos": [
+      {
+        "src": "photos/brooklyn-2024/01.jpg",
+        "thumb": "photos/brooklyn-2024/t/01.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 1 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/02.jpg",
+        "thumb": "photos/brooklyn-2024/t/02.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 2 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/03.jpg",
+        "thumb": "photos/brooklyn-2024/t/03.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 3 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/04.jpg",
+        "thumb": "photos/brooklyn-2024/t/04.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 4 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/05.jpg",
+        "thumb": "photos/brooklyn-2024/t/05.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 5 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/06.jpg",
+        "thumb": "photos/brooklyn-2024/t/06.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 6 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/07.jpg",
+        "thumb": "photos/brooklyn-2024/t/07.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 7 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/08.jpg",
+        "thumb": "photos/brooklyn-2024/t/08.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 8 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/09.jpg",
+        "thumb": "photos/brooklyn-2024/t/09.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 9 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/10.jpg",
+        "thumb": "photos/brooklyn-2024/t/10.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 10 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/11.jpg",
+        "thumb": "photos/brooklyn-2024/t/11.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 11 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/12.jpg",
+        "thumb": "photos/brooklyn-2024/t/12.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 12 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/13.jpg",
+        "thumb": "photos/brooklyn-2024/t/13.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 13 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/14.jpg",
+        "thumb": "photos/brooklyn-2024/t/14.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 14 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/15.jpg",
+        "thumb": "photos/brooklyn-2024/t/15.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 15 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/16.jpg",
+        "thumb": "photos/brooklyn-2024/t/16.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 16 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/17.jpg",
+        "thumb": "photos/brooklyn-2024/t/17.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 17 of 18",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/brooklyn-2024/18.jpg",
+        "thumb": "photos/brooklyn-2024/t/18.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 18 of 18",
+        "fit": "cover"
+      }
+    ],
+    "lci": "pre-LCI"
+  },
+  {
+    "id": "tulley-2025",
+    "rank": 3,
+    "source": "cpo",
+    "status": "standout",
+    "year": 2025,
+    "title": "2025 BMW 430i xDrive Gran Coupe",
+    "dealer": "Tulley BMW of Manchester",
+    "location": "Manchester, NH",
+    "distance": "204 mi from Jersey City",
+    "miles": 22971,
+    "drive": "xDrive",
+    "ext": "Skyscraper Grey",
+    "int": "Cognac",
+    "asking": 39904,
+    "askNote": "Listing price, after 2 price drops",
+    "otd": 42748,
+    "payment": 655,
+    "otdNote": "Asking price includes a $599 doc fee. NH has no sales tax, so NJ tax is paid at the NJ MVC when you register (estimated).",
+    "packages": [
+      "Harman Kardon surround sound",
+      "Premium Package",
+      "Driving Assistance Package",
+      "Parking Assistance Package",
+      "Heated steering wheel",
+      "New tires, per the seller",
+      "No M Sport listed"
+    ],
+    "harmanKardon": "Yes",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about May 2029 (reaches the 50,000-mile limit first).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about May 2030, roughly 39 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported",
+      "1 owner (Carfax 1-owner, per the seller)",
+      "Personal use"
+    ],
+    "flags": [],
+    "activity": "Listed 11/16/26 (33 days). 2 price drops totaling $3,621 (12/12 and 12/17).",
+    "notes": "Newest and best equipped under $40k, but the farthest drive. Update Dec 22, 2026, from dealer email (Christopher Olsen, 603-206-2185): (1) The dealer requires in-house financing (BMW Financial Services or its other lenders), so an outside credit union or third-party loan cannot be used. Rate and early payoff terms are Unconfirmed. (2) They give a 20-day temporary plate, but registration typically takes 25 to 45 days, so there could be a gap of roughly 5 to 25 days (Estimate) when the car cannot be driven. Whether the temporary plate can be extended is Unconfirmed. (3) Signing must be done in person, there is no shipping, and a non-refundable deposit is only allowed if you visit within 3 days with a finalized deal.",
+    "vin": "WBA33FB05SFU61650",
+    "url": "https://www.cars.com/vehicledetail/387c3532-d050-4168-935e-741b30204a6f/",
+    "urlLabel": "Cars.com",
+    "photos": [
+      {
+        "src": "photos/tulley-2025/01.jpg",
+        "thumb": "photos/tulley-2025/t/01.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 1 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/02.jpg",
+        "thumb": "photos/tulley-2025/t/02.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 2 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/03.jpg",
+        "thumb": "photos/tulley-2025/t/03.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 3 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/04.jpg",
+        "thumb": "photos/tulley-2025/t/04.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 4 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/05.jpg",
+        "thumb": "photos/tulley-2025/t/05.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 5 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/06.jpg",
+        "thumb": "photos/tulley-2025/t/06.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 6 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/07.jpg",
+        "thumb": "photos/tulley-2025/t/07.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 7 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/08.jpg",
+        "thumb": "photos/tulley-2025/t/08.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 8 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/09.jpg",
+        "thumb": "photos/tulley-2025/t/09.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 9 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/10.jpg",
+        "thumb": "photos/tulley-2025/t/10.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 10 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/11.jpg",
+        "thumb": "photos/tulley-2025/t/11.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 11 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/12.jpg",
+        "thumb": "photos/tulley-2025/t/12.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 12 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/13.jpg",
+        "thumb": "photos/tulley-2025/t/13.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 13 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/14.jpg",
+        "thumb": "photos/tulley-2025/t/14.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 14 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/15.jpg",
+        "thumb": "photos/tulley-2025/t/15.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 15 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/16.jpg",
+        "thumb": "photos/tulley-2025/t/16.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 16 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/17.jpg",
+        "thumb": "photos/tulley-2025/t/17.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 17 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/18.jpg",
+        "thumb": "photos/tulley-2025/t/18.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 18 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/19.jpg",
+        "thumb": "photos/tulley-2025/t/19.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 19 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/20.jpg",
+        "thumb": "photos/tulley-2025/t/20.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 20 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/21.jpg",
+        "thumb": "photos/tulley-2025/t/21.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 21 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/22.jpg",
+        "thumb": "photos/tulley-2025/t/22.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 22 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/23.jpg",
+        "thumb": "photos/tulley-2025/t/23.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 23 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/24.jpg",
+        "thumb": "photos/tulley-2025/t/24.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 24 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/25.jpg",
+        "thumb": "photos/tulley-2025/t/25.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 25 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/26.jpg",
+        "thumb": "photos/tulley-2025/t/26.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 26 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/27.jpg",
+        "thumb": "photos/tulley-2025/t/27.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 27 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/28.jpg",
+        "thumb": "photos/tulley-2025/t/28.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 28 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/29.jpg",
+        "thumb": "photos/tulley-2025/t/29.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 29 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tulley-2025/30.jpg",
+        "thumb": "photos/tulley-2025/t/30.jpg",
+        "alt": "2025 BMW 430i xDrive Gran Coupe, photo 30 of 30",
+        "fit": "cover"
+      }
+    ],
+    "lci": "LCI refresh"
+  },
+  {
+    "id": "wideworld-2024",
+    "source": "cpo",
+    "status": "flag",
+    "flagLabel": "Damage reported + open recall",
+    "isNew": true,
+    "newLabel": "New Dec 22",
+    "year": 2024,
+    "title": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package)",
+    "dealer": "Wide World BMW",
+    "location": "Spring Valley, NY",
+    "distance": "About 30 mi from Jersey City (Estimate)",
+    "miles": 22251,
+    "drive": "xDrive",
+    "ext": "Black Sapphire Metallic",
+    "int": "Cognac Perforated Sensatec",
+    "asking": 39825,
+    "askNote": "List price $39,825 plus a $175 doc fee = $40,000 dealer total.",
+    "otd": 42850,
+    "payment": 657,
+    "otdNote": "Estimate from the hub sheet. Includes the $175 doc fee. No NJ 0.4% luxury surcharge because the price is under $45,000. Est. financed after $10,000 down: $32,850 (Estimate).",
+    "packages": [
+      "M Sport Package",
+      "Shadowline Package: Extended Shadowline Trim, Black Mirror Caps, M Shadowline Lights",
+      "M Sport brakes with red calipers",
+      "Parking Assistance Package",
+      "Hi-Fi audio (not Harman Kardon)"
+    ],
+    "harmanKardon": "No (Hi-Fi audio)",
+    "mSport": "Yes",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). In-service date is an estimate from the Carfax first registration on 4/22/2024, so the dates below are estimates.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Apr 2028.",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Apr 2029, roughly 26 months from a Feb 2027 purchase.",
+      "The door-jamb label in the listing photos shows manufacture date 03/24."
+    ],
+    "history": [
+      "1 owner",
+      "Personal lease",
+      "New York",
+      "Damage reported on Carfax 2/12/2025 (details Unconfirmed)"
+    ],
+    "flags": [
+      "Carfax shows damage reported 2/12/2025. No details are given, and no airbag deployment or total loss is reported. Carfax suggests a collision inspection. Damage details are Unconfirmed.",
+      "Open recall 26V-438 (engine starter). Carfax says the remedy is not available yet for this VIN.",
+      "Mileage mismatch: the dealer page and visor.vin show 20,250 mi, while Carfax shows 22,251 mi (Carfax figure used here)."
+    ],
+    "activity": "Listed 12/22/26 on visor.vin (listed today as of 12/22). Stock NWWB26134A. Dealer phone (845) 425-2600.",
+    "notes": "Under the $43k target, with the desired factory black trim. Clear the three flags first. Photos are the listing photos from visor.vin for this VIN; the door-jamb photo shows VIN WBA73AV05RFS96242.",
+    "vin": "WBA73AV05RFS96242",
+    "url": "https://www.wideworldofcarsbmw.com/inventory/certified-used-2024-bmw-4-series-430i-xdrive-gran-coupe-awd-4d-hatchback-wba73av05rfs96242/",
+    "urlLabel": "Wide World BMW",
+    "photos": [
+      {
+        "src": "photos/wideworld-2024/01.jpg",
+        "thumb": "photos/wideworld-2024/t/01.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 1 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/02.jpg",
+        "thumb": "photos/wideworld-2024/t/02.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 2 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/03.jpg",
+        "thumb": "photos/wideworld-2024/t/03.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 3 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/04.jpg",
+        "thumb": "photos/wideworld-2024/t/04.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 4 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/05.jpg",
+        "thumb": "photos/wideworld-2024/t/05.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 5 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/06.jpg",
+        "thumb": "photos/wideworld-2024/t/06.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 6 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/07.jpg",
+        "thumb": "photos/wideworld-2024/t/07.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 7 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/08.jpg",
+        "thumb": "photos/wideworld-2024/t/08.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 8 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/09.jpg",
+        "thumb": "photos/wideworld-2024/t/09.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 9 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/10.jpg",
+        "thumb": "photos/wideworld-2024/t/10.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 10 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/11.jpg",
+        "thumb": "photos/wideworld-2024/t/11.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 11 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/12.jpg",
+        "thumb": "photos/wideworld-2024/t/12.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 12 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/13.jpg",
+        "thumb": "photos/wideworld-2024/t/13.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 13 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/14.jpg",
+        "thumb": "photos/wideworld-2024/t/14.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 14 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/15.jpg",
+        "thumb": "photos/wideworld-2024/t/15.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 15 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/16.jpg",
+        "thumb": "photos/wideworld-2024/t/16.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 16 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/17.jpg",
+        "thumb": "photos/wideworld-2024/t/17.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 17 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/18.jpg",
+        "thumb": "photos/wideworld-2024/t/18.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 18 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/19.jpg",
+        "thumb": "photos/wideworld-2024/t/19.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 19 of 25",
+        "fit": "contain"
+      },
+      {
+        "src": "photos/wideworld-2024/20.jpg",
+        "thumb": "photos/wideworld-2024/t/20.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 20 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/21.jpg",
+        "thumb": "photos/wideworld-2024/t/21.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 21 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/22.jpg",
+        "thumb": "photos/wideworld-2024/t/22.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 22 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/23.jpg",
+        "thumb": "photos/wideworld-2024/t/23.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 23 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/24.jpg",
+        "thumb": "photos/wideworld-2024/t/24.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 24 of 25",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/wideworld-2024/25.jpg",
+        "thumb": "photos/wideworld-2024/t/25.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe (M Sport + Shadowline Package), photo 25 of 25",
+        "fit": "cover"
+      }
+    ],
+    "lci": "pre-LCI",
+    "rank": 4
+  },
+  {
+    "id": "atlanticcity-2024",
+    "rank": 5,
+    "source": "cpo",
+    "status": "flag",
+    "flagLabel": "Open recall",
+    "year": 2024,
+    "title": "2024 BMW 430i xDrive Gran Coupe",
+    "dealer": "BMW of Atlantic City",
+    "location": "Egg Harbor Township, NJ",
+    "distance": "96 mi from Jersey City",
+    "miles": 14572,
+    "drive": "xDrive",
+    "ext": "Jet Black",
+    "int": "Black perforated Sensatec",
+    "asking": 41498,
+    "askNote": "Listing price, after a $299 drop",
+    "otd": 44447,
+    "payment": 689,
+    "otdNote": "Doc fee assumed to be included in the asking price (the same dealer's other car includes $799).",
+    "packages": [
+      "Packages not listed"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2028 (4-year limit).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2029, roughly 28 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported",
+      "1 owner",
+      "Personal use"
+    ],
+    "flags": [
+      "Open recall reported. It should be fixed before delivery."
+    ],
+    "activity": "Cars.com shows a $299 price drop. List date not shown.",
+    "notes": "The link goes to a Cars.com search page, not the exact listing, so find the car by VIN.",
+    "vin": "WBA73AV06RFS27866",
+    "url": "https://www.cars.com/shopping/bmw-430_gran_coupe-i_xdrive/jersey_city-nj/",
+    "urlLabel": "Cars.com search",
+    "urlNote": "This link opens a Cars.com search page. Find the car by VIN.",
+    "photos": [
+      {
+        "src": "photos/atlanticcity-2024/01.jpg",
+        "thumb": "photos/atlanticcity-2024/t/01.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 1 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/02.jpg",
+        "thumb": "photos/atlanticcity-2024/t/02.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 2 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/03.jpg",
+        "thumb": "photos/atlanticcity-2024/t/03.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 3 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/04.jpg",
+        "thumb": "photos/atlanticcity-2024/t/04.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 4 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/05.jpg",
+        "thumb": "photos/atlanticcity-2024/t/05.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 5 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/06.jpg",
+        "thumb": "photos/atlanticcity-2024/t/06.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 6 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/07.jpg",
+        "thumb": "photos/atlanticcity-2024/t/07.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 7 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/08.jpg",
+        "thumb": "photos/atlanticcity-2024/t/08.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 8 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/09.jpg",
+        "thumb": "photos/atlanticcity-2024/t/09.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 9 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/10.jpg",
+        "thumb": "photos/atlanticcity-2024/t/10.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 10 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/11.jpg",
+        "thumb": "photos/atlanticcity-2024/t/11.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 11 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/12.jpg",
+        "thumb": "photos/atlanticcity-2024/t/12.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 12 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/13.jpg",
+        "thumb": "photos/atlanticcity-2024/t/13.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 13 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/14.jpg",
+        "thumb": "photos/atlanticcity-2024/t/14.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 14 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/15.jpg",
+        "thumb": "photos/atlanticcity-2024/t/15.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 15 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/16.jpg",
+        "thumb": "photos/atlanticcity-2024/t/16.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 16 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/17.jpg",
+        "thumb": "photos/atlanticcity-2024/t/17.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 17 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/18.jpg",
+        "thumb": "photos/atlanticcity-2024/t/18.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 18 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/19.jpg",
+        "thumb": "photos/atlanticcity-2024/t/19.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 19 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/20.jpg",
+        "thumb": "photos/atlanticcity-2024/t/20.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 20 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/21.jpg",
+        "thumb": "photos/atlanticcity-2024/t/21.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 21 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/22.jpg",
+        "thumb": "photos/atlanticcity-2024/t/22.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 22 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/23.jpg",
+        "thumb": "photos/atlanticcity-2024/t/23.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 23 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/24.jpg",
+        "thumb": "photos/atlanticcity-2024/t/24.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 24 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/25.jpg",
+        "thumb": "photos/atlanticcity-2024/t/25.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 25 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/26.jpg",
+        "thumb": "photos/atlanticcity-2024/t/26.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 26 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/27.jpg",
+        "thumb": "photos/atlanticcity-2024/t/27.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 27 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/28.jpg",
+        "thumb": "photos/atlanticcity-2024/t/28.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 28 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/29.jpg",
+        "thumb": "photos/atlanticcity-2024/t/29.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 29 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/atlanticcity-2024/30.jpg",
+        "thumb": "photos/atlanticcity-2024/t/30.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 30 of 30",
+        "fit": "cover"
+      }
+    ],
+    "lci": "pre-LCI"
+  },
+  {
+    "id": "tenafly-2024",
+    "rank": 6,
+    "source": "cpo",
+    "status": "flag",
+    "flagLabel": "Prior use + price differs",
+    "year": 2024,
+    "title": "2024 BMW 430i xDrive Gran Coupe",
+    "dealer": "BMW of Tenafly",
+    "location": "Tenafly, NJ",
+    "distance": "14 mi from Jersey City",
+    "miles": 13272,
+    "drive": "xDrive",
+    "ext": "Jet Black",
+    "int": "Tacora Red",
+    "asking": 43000,
+    "askNote": "Cars.com price. Motoria shows $43,985.",
+    "otd": 46689,
+    "payment": 734,
+    "otdNote": "Assumes a $600 doc fee.",
+    "packages": [
+      "Convenience Package",
+      "Parking Assistance Package",
+      "Hi-Fi audio",
+      "No M Sport or Harman Kardon listed"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2028 (4-year limit).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2029, roughly 28 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported",
+      "1 owner"
+    ],
+    "flags": [
+      "Non-personal use reported. Verify it is not a rental.",
+      "Price differs by source: Cars.com $43,000, Motoria $43,985."
+    ],
+    "activity": "Listed 11/24/26 (25 days).",
+    "notes": "Closest NJ dealer.",
+    "vin": "WBA73AV01RFR96260",
+    "url": "https://motoria.ai/listings/certified-2024-bmw-430i-xdrive-gran-coupe-in-tenafly-nj-07670-1001-5a1T1nQ9RKxtowTqlNokhM",
+    "urlLabel": "Motoria",
+    "photos": [
+      {
+        "src": "photos/tenafly-2024/01.jpg",
+        "thumb": "photos/tenafly-2024/t/01.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 1 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/02.jpg",
+        "thumb": "photos/tenafly-2024/t/02.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 2 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/03.jpg",
+        "thumb": "photos/tenafly-2024/t/03.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 3 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/04.jpg",
+        "thumb": "photos/tenafly-2024/t/04.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 4 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/05.jpg",
+        "thumb": "photos/tenafly-2024/t/05.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 5 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/06.jpg",
+        "thumb": "photos/tenafly-2024/t/06.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 6 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/07.jpg",
+        "thumb": "photos/tenafly-2024/t/07.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 7 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/08.jpg",
+        "thumb": "photos/tenafly-2024/t/08.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 8 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/09.jpg",
+        "thumb": "photos/tenafly-2024/t/09.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 9 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/10.jpg",
+        "thumb": "photos/tenafly-2024/t/10.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 10 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/11.jpg",
+        "thumb": "photos/tenafly-2024/t/11.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 11 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/12.jpg",
+        "thumb": "photos/tenafly-2024/t/12.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 12 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/13.jpg",
+        "thumb": "photos/tenafly-2024/t/13.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 13 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/14.jpg",
+        "thumb": "photos/tenafly-2024/t/14.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 14 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/15.jpg",
+        "thumb": "photos/tenafly-2024/t/15.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 15 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/16.jpg",
+        "thumb": "photos/tenafly-2024/t/16.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 16 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/17.jpg",
+        "thumb": "photos/tenafly-2024/t/17.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 17 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/18.jpg",
+        "thumb": "photos/tenafly-2024/t/18.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 18 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/19.jpg",
+        "thumb": "photos/tenafly-2024/t/19.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 19 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/20.jpg",
+        "thumb": "photos/tenafly-2024/t/20.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 20 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/21.jpg",
+        "thumb": "photos/tenafly-2024/t/21.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 21 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/22.jpg",
+        "thumb": "photos/tenafly-2024/t/22.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 22 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/23.jpg",
+        "thumb": "photos/tenafly-2024/t/23.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 23 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/24.jpg",
+        "thumb": "photos/tenafly-2024/t/24.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 24 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/25.jpg",
+        "thumb": "photos/tenafly-2024/t/25.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 25 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/26.jpg",
+        "thumb": "photos/tenafly-2024/t/26.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 26 of 27",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/tenafly-2024/27.jpg",
+        "thumb": "photos/tenafly-2024/t/27.jpg",
+        "alt": "2024 BMW 430i xDrive Gran Coupe, photo 27 of 27",
+        "fit": "cover"
+      }
+    ],
+    "lci": "pre-LCI"
+  },
+  {
+    "id": "huntington-2024",
+    "rank": 7,
+    "source": "cpo",
+    "status": "flag",
+    "flagLabel": "Price and availability unclear",
+    "year": 2024,
+    "title": "2024 BMW 430i xDrive Gran Coupe",
+    "dealer": "Habberstad BMW of Huntington",
+    "location": "Huntington Station, NY",
+    "distance": "37 mi from Jersey City",
+    "miles": 14865,
+    "drive": "xDrive",
+    "ext": "Black Sapphire",
+    "int": "Not listed",
+    "asking": 46000,
+    "askNote": "Cars.com price",
+    "otd": 49619,
+    "payment": 792,
+    "otdNote": "Includes the NJ 0.4% luxury surcharge estimate (asking price is over $45,000).",
+    "packages": [
+      "Not listed on Cars.com",
+      "A dealer-feed page for the same VIN lists Premium and Parking Assistance packages and a Cognac interior"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "Cars.com lists it as Certified, but the dealer page says Used. Confirm CPO status in writing.",
+      "If it is CPO: est. BMW factory cover (4 years / 50,000 miles) to about Jun 2028, CPO year (unlimited miles) to about Jun 2029. The in-service date is not listed, so these dates are estimates."
+    ],
+    "history": [
+      "No accidents reported",
+      "1 owner",
+      "Personal use",
+      "No open recalls"
+    ],
+    "flags": [
+      "A dealer-feed page for this VIN (autobypayment.com, 14,868 mi) shows $37,995 and calls it Used, versus $46,000 Certified on Cars.com.",
+      "Carfax shows a listing for this VIN removed 12/12/26. Confirm the price and that it is still for sale."
+    ],
+    "activity": "Not listed on Cars.com. The dealer-feed page shows 19 days on the lot.",
+    "notes": "Over the $43k target, and availability is uncertain. The link goes to a Cars.com search page, so find the car by VIN.",
+    "vin": "WBA73AV08RFT43683",
+    "url": "https://www.cars.com/shopping/bmw-430_gran_coupe-2024/brooklyn-ny/",
+    "urlLabel": "Cars.com search",
+    "urlNote": "This link opens a Cars.com search page. Find the car by VIN.",
+    "photos": [],
+    "lci": "pre-LCI"
+  },
+  {
+    "id": "reading-2026",
+    "rank": 8,
+    "source": "cpo",
+    "status": "flag",
+    "flagLabel": "Prior use + price differs",
+    "year": 2026,
+    "title": "2026 BMW 430i xDrive Gran Coupe",
+    "dealer": "BMW of Reading",
+    "location": "Reading, PA",
+    "distance": "104 mi from Jersey City",
+    "miles": 8895,
+    "drive": "xDrive",
+    "ext": "Gray Metallic",
+    "int": "Tacora Red",
+    "asking": 47010,
+    "askNote": "Cars.com price. Motoria shows $49,988.",
+    "otd": 50833,
+    "payment": 817,
+    "otdNote": "Assumes a $300 doc fee and includes the NJ 0.4% luxury surcharge estimate.",
+    "packages": [
+      "Packages not listed"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2030 (4-year limit).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2031, roughly 52 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported"
+    ],
+    "flags": [
+      "Non-personal use reported. Verify it is not a rental.",
+      "Price differs by source: Cars.com $47,010, Motoria $49,988."
+    ],
+    "activity": "Motoria shows it listed about 33 days.",
+    "notes": "Cheapest dark or gray 2026, but the sources disagree on price.",
+    "vin": "WBA33FB08TFW41500",
+    "url": "https://motoria.ai/listings/certified-2026-bmw-430i-xdrive-gran-coupe-in-reading-pa-19607-5UqIvATPWIsnBhuWU5Pu8O",
+    "urlLabel": "Motoria",
+    "photos": [
+      {
+        "src": "photos/reading-2026/01.jpg",
+        "thumb": "photos/reading-2026/t/01.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 1 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/02.jpg",
+        "thumb": "photos/reading-2026/t/02.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 2 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/03.jpg",
+        "thumb": "photos/reading-2026/t/03.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 3 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/04.jpg",
+        "thumb": "photos/reading-2026/t/04.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 4 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/05.jpg",
+        "thumb": "photos/reading-2026/t/05.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 5 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/06.jpg",
+        "thumb": "photos/reading-2026/t/06.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 6 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/07.jpg",
+        "thumb": "photos/reading-2026/t/07.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 7 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/08.jpg",
+        "thumb": "photos/reading-2026/t/08.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 8 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/09.jpg",
+        "thumb": "photos/reading-2026/t/09.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 9 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/10.jpg",
+        "thumb": "photos/reading-2026/t/10.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 10 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/11.jpg",
+        "thumb": "photos/reading-2026/t/11.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 11 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/12.jpg",
+        "thumb": "photos/reading-2026/t/12.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 12 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/13.jpg",
+        "thumb": "photos/reading-2026/t/13.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 13 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/14.jpg",
+        "thumb": "photos/reading-2026/t/14.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 14 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/15.jpg",
+        "thumb": "photos/reading-2026/t/15.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 15 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/16.jpg",
+        "thumb": "photos/reading-2026/t/16.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 16 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/17.jpg",
+        "thumb": "photos/reading-2026/t/17.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 17 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/18.jpg",
+        "thumb": "photos/reading-2026/t/18.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 18 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/19.jpg",
+        "thumb": "photos/reading-2026/t/19.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 19 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/20.jpg",
+        "thumb": "photos/reading-2026/t/20.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 20 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/21.jpg",
+        "thumb": "photos/reading-2026/t/21.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 21 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/22.jpg",
+        "thumb": "photos/reading-2026/t/22.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 22 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/23.jpg",
+        "thumb": "photos/reading-2026/t/23.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 23 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/24.jpg",
+        "thumb": "photos/reading-2026/t/24.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 24 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/25.jpg",
+        "thumb": "photos/reading-2026/t/25.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 25 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/26.jpg",
+        "thumb": "photos/reading-2026/t/26.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 26 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/27.jpg",
+        "thumb": "photos/reading-2026/t/27.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 27 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/28.jpg",
+        "thumb": "photos/reading-2026/t/28.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 28 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/29.jpg",
+        "thumb": "photos/reading-2026/t/29.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 29 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/30.jpg",
+        "thumb": "photos/reading-2026/t/30.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 30 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/31.jpg",
+        "thumb": "photos/reading-2026/t/31.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 31 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/32.jpg",
+        "thumb": "photos/reading-2026/t/32.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 32 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/reading-2026/33.jpg",
+        "thumb": "photos/reading-2026/t/33.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 33 of 33",
+        "fit": "cover"
+      }
+    ],
+    "lci": "LCI refresh"
+  },
+  {
+    "id": "smithtown-2025",
+    "rank": 9,
+    "source": "cpo",
+    "status": "clean",
+    "year": 2025,
+    "title": "2025 BMW 430i Gran Coupe (xDrive per VIN)",
+    "dealer": "Competition BMW of Smithtown",
+    "location": "Saint James, NY",
+    "distance": "48 mi from Jersey City",
+    "miles": 9877,
+    "drive": "xDrive (per VIN)",
+    "ext": "Brooklyn Grey",
+    "int": "Not listed",
+    "asking": 47611,
+    "askNote": "Cars.com price",
+    "otd": 51343,
+    "payment": 827,
+    "otdNote": "Includes the NJ 0.4% luxury surcharge estimate (asking price is over $45,000).",
+    "packages": [
+      "Packages not listed"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2029 (4-year limit).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2030, roughly 40 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported",
+      "Multiple owners",
+      "Personal use only",
+      "No open recalls"
+    ],
+    "flags": [],
+    "activity": "Not listed.",
+    "notes": "Priced like a 2026 even though it is a 2025. The link goes to a Cars.com search page, so find the car by VIN.",
+    "vin": "WBA33FB09SFU52899",
+    "url": "https://www.cars.com/shopping/bmw-430_gran_coupe-2025/brooklyn-ny/",
+    "urlLabel": "Cars.com search",
+    "urlNote": "This link opens a Cars.com search page. Find the car by VIN.",
+    "photos": [],
+    "lci": "LCI refresh"
+  },
+  {
+    "id": "turnersville-2026",
+    "source": "cpo",
+    "status": "flag",
+    "flagLabel": "Prior use: corporate fleet",
+    "isNew": true,
+    "newLabel": "New Dec 22",
+    "year": 2026,
+    "title": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim)",
+    "dealer": "BMW of Turnersville",
+    "location": "Turnersville, NJ",
+    "distance": "South Jersey; distance from Jersey City not listed",
+    "miles": 8606,
+    "drive": "xDrive",
+    "ext": "Black Sapphire Metallic",
+    "int": "Cognac Perforated Sensatec",
+    "asking": 47640,
+    "askNote": "Market price $47,640 plus $799 dealer fees = $48,439 total before tax.",
+    "otd": 52050,
+    "payment": 841,
+    "otdNote": "Estimate from the hub sheet. Includes the $799 fees and the NJ 0.4% luxury surcharge. Est. financed after $10,000 down: $42,050 (Estimate). Financing rate at this amount is Unconfirmed.",
+    "packages": [
+      "M Sport Package",
+      "Extended Shadowline Trim",
+      "Premium Package",
+      "Driving Assistance Package",
+      "Parking Assistance Package",
+      "Harman Kardon audio",
+      "Head-up display (HUD)",
+      "3D cameras",
+      "Full Shadowline Package Unconfirmed"
+    ],
+    "harmanKardon": "Yes",
+    "mSport": "Yes",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). In-service date is an estimate from the Carfax first registration on 2/19/2026, so the dates below are estimates.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Feb 2030.",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Feb 2031, roughly 48 months from a Feb 2027 purchase.",
+      "The door-jamb label in the listing photos shows manufacture date 10/25."
+    ],
+    "history": [
+      "No accidents per Carfax 12/22/26",
+      "1 owner",
+      "No open recalls per Carfax 12/22/26",
+      "Corporate fleet vehicle (possibly the dealer's own loaner, Unconfirmed)",
+      "Carfax shows 8,615 mi; listing shows 8,606 mi"
+    ],
+    "flags": [
+      "Prior use: corporate fleet vehicle per Carfax, possibly the dealer's own loaner (Unconfirmed). Confirm prior use."
+    ],
+    "activity": "visor.vin shows 383 days since first listed (first listed 12/4/2025 at $61,189), with 15 price changes, latest -$348 on 12/16/26 to $48,439. Stock WL96756.",
+    "notes": "Matches first-choice spec: 2025 or newer, black, factory black trim. Over the $43,000 target. Photos are the listing photos from visor.vin for this VIN; the door-jamb photo shows VIN WBA33FB03TFV96756.",
+    "vin": "WBA33FB03TFV96756",
+    "url": "https://www.turnersvilleautomall.com/certified/BMW/2026-BMW-4-Series-ef9e47ebac183c9188c1201d59f53db0.htm",
+    "urlLabel": "BMW of Turnersville",
+    "photos": [
+      {
+        "src": "photos/turnersville-2026/01.jpg",
+        "thumb": "photos/turnersville-2026/t/01.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 1 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/02.jpg",
+        "thumb": "photos/turnersville-2026/t/02.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 2 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/03.jpg",
+        "thumb": "photos/turnersville-2026/t/03.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 3 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/04.jpg",
+        "thumb": "photos/turnersville-2026/t/04.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 4 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/05.jpg",
+        "thumb": "photos/turnersville-2026/t/05.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 5 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/06.jpg",
+        "thumb": "photos/turnersville-2026/t/06.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 6 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/07.jpg",
+        "thumb": "photos/turnersville-2026/t/07.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 7 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/08.jpg",
+        "thumb": "photos/turnersville-2026/t/08.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 8 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/09.jpg",
+        "thumb": "photos/turnersville-2026/t/09.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 9 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/10.jpg",
+        "thumb": "photos/turnersville-2026/t/10.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 10 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/11.jpg",
+        "thumb": "photos/turnersville-2026/t/11.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 11 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/12.jpg",
+        "thumb": "photos/turnersville-2026/t/12.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 12 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/13.jpg",
+        "thumb": "photos/turnersville-2026/t/13.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 13 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/14.jpg",
+        "thumb": "photos/turnersville-2026/t/14.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 14 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/15.jpg",
+        "thumb": "photos/turnersville-2026/t/15.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 15 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/16.jpg",
+        "thumb": "photos/turnersville-2026/t/16.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 16 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/17.jpg",
+        "thumb": "photos/turnersville-2026/t/17.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 17 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/18.jpg",
+        "thumb": "photos/turnersville-2026/t/18.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 18 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/19.jpg",
+        "thumb": "photos/turnersville-2026/t/19.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 19 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/20.jpg",
+        "thumb": "photos/turnersville-2026/t/20.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 20 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/21.jpg",
+        "thumb": "photos/turnersville-2026/t/21.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 21 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/22.jpg",
+        "thumb": "photos/turnersville-2026/t/22.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 22 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/23.jpg",
+        "thumb": "photos/turnersville-2026/t/23.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 23 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/24.jpg",
+        "thumb": "photos/turnersville-2026/t/24.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 24 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/25.jpg",
+        "thumb": "photos/turnersville-2026/t/25.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 25 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/26.jpg",
+        "thumb": "photos/turnersville-2026/t/26.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 26 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/27.jpg",
+        "thumb": "photos/turnersville-2026/t/27.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 27 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/28.jpg",
+        "thumb": "photos/turnersville-2026/t/28.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 28 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/29.jpg",
+        "thumb": "photos/turnersville-2026/t/29.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 29 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/30.jpg",
+        "thumb": "photos/turnersville-2026/t/30.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 30 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/31.jpg",
+        "thumb": "photos/turnersville-2026/t/31.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 31 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/32.jpg",
+        "thumb": "photos/turnersville-2026/t/32.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 32 of 33",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/turnersville-2026/33.jpg",
+        "thumb": "photos/turnersville-2026/t/33.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe (M Sport + Extended Shadowline Trim), photo 33 of 33",
+        "fit": "cover"
+      }
+    ],
+    "lci": "LCI refresh",
+    "rank": 10
+  },
+  {
+    "id": "allentown-2026",
+    "rank": 11,
+    "source": "cpo",
+    "status": "clean",
+    "year": 2026,
+    "title": "2026 BMW 430i xDrive Gran Coupe",
+    "dealer": "BMW of Allentown",
+    "location": "Allentown, PA",
+    "distance": "80 mi from Jersey City",
+    "miles": 6501,
+    "drive": "xDrive",
+    "ext": "Black Sapphire",
+    "int": "Cognac",
+    "asking": 49946,
+    "askNote": "Listing price, after 4 price drops",
+    "otd": 53655,
+    "payment": 873,
+    "otdNote": "Includes the NJ 0.4% luxury surcharge estimate (asking price is over $45,000).",
+    "packages": [
+      "Harman Kardon surround sound",
+      "Premium Package",
+      "Driving Assistance Package",
+      "Parking Assistance Package",
+      "Heated steering wheel",
+      "Curved display with head-up display (HUD)",
+      "No M Sport listed"
+    ],
+    "harmanKardon": "Yes",
+    "mSport": "Not listed",
+    "warranty": [
+      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
+      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2030 (4-year limit).",
+      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2031, roughly 52 months from a Feb 2027 purchase."
+    ],
+    "history": [
+      "No accidents reported",
+      "Personal use only",
+      "No open recalls",
+      "Owner count not listed"
+    ],
+    "flags": [],
+    "activity": "Listed 11/22/26 (27 days). 4 price drops totaling $2,535, latest $698 on 12/15.",
+    "notes": "Best 2026 in dark, but about $10k over the 2024 and 2025 cars.",
+    "vin": "WBA33FB01TFW21699",
+    "url": "https://www.cars.com/vehicledetail/18fb5ab2-3800-4966-b483-45ffe9d96c78/",
+    "urlLabel": "Cars.com",
+    "photos": [
+      {
+        "src": "photos/allentown-2026/01.jpg",
+        "thumb": "photos/allentown-2026/t/01.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 1 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/02.jpg",
+        "thumb": "photos/allentown-2026/t/02.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 2 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/03.jpg",
+        "thumb": "photos/allentown-2026/t/03.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 3 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/04.jpg",
+        "thumb": "photos/allentown-2026/t/04.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 4 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/05.jpg",
+        "thumb": "photos/allentown-2026/t/05.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 5 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/06.jpg",
+        "thumb": "photos/allentown-2026/t/06.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 6 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/07.jpg",
+        "thumb": "photos/allentown-2026/t/07.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 7 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/08.jpg",
+        "thumb": "photos/allentown-2026/t/08.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 8 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/09.jpg",
+        "thumb": "photos/allentown-2026/t/09.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 9 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/10.jpg",
+        "thumb": "photos/allentown-2026/t/10.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 10 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/11.jpg",
+        "thumb": "photos/allentown-2026/t/11.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 11 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/12.jpg",
+        "thumb": "photos/allentown-2026/t/12.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 12 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/13.jpg",
+        "thumb": "photos/allentown-2026/t/13.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 13 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/14.jpg",
+        "thumb": "photos/allentown-2026/t/14.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 14 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/15.jpg",
+        "thumb": "photos/allentown-2026/t/15.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 15 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/16.jpg",
+        "thumb": "photos/allentown-2026/t/16.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 16 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/17.jpg",
+        "thumb": "photos/allentown-2026/t/17.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 17 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/18.jpg",
+        "thumb": "photos/allentown-2026/t/18.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 18 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/19.jpg",
+        "thumb": "photos/allentown-2026/t/19.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 19 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/20.jpg",
+        "thumb": "photos/allentown-2026/t/20.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 20 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/21.jpg",
+        "thumb": "photos/allentown-2026/t/21.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 21 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/22.jpg",
+        "thumb": "photos/allentown-2026/t/22.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 22 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/23.jpg",
+        "thumb": "photos/allentown-2026/t/23.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 23 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/24.jpg",
+        "thumb": "photos/allentown-2026/t/24.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 24 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/25.jpg",
+        "thumb": "photos/allentown-2026/t/25.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 25 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/26.jpg",
+        "thumb": "photos/allentown-2026/t/26.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 26 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/27.jpg",
+        "thumb": "photos/allentown-2026/t/27.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 27 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/28.jpg",
+        "thumb": "photos/allentown-2026/t/28.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 28 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/29.jpg",
+        "thumb": "photos/allentown-2026/t/29.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 29 of 30",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/allentown-2026/30.jpg",
+        "thumb": "photos/allentown-2026/t/30.jpg",
+        "alt": "2026 BMW 430i xDrive Gran Coupe, photo 30 of 30",
+        "fit": "cover"
+      }
+    ],
+    "lci": "LCI refresh"
+  },
+  {
+    "id": "carvana-4938182",
+    "rank": 12,
+    "source": "carvana",
+    "status": "clean",
+    "isNew": true,
+    "year": 2023,
+    "title": "2023 BMW 430i xDrive Gran Coupe",
+    "dealer": "Carvana",
+    "location": "Delivered to Jersey City",
+    "distance": "Shipping $490",
+    "miles": 19003,
+    "drive": "xDrive",
+    "ext": "Skyscraper Grey Metallic",
+    "int": "Black perforated SensaTec",
+    "asking": 33590,
+    "askWas": 33990,
+    "shipping": 490,
+    "askNote": "Was $33,990. Plus $490 shipping = $34,080 before tax and fees.",
+    "otdLow": 36700,
+    "otdHigh": 36950,
+    "paymentLow": 534,
+    "paymentHigh": 539,
+    "otdNote": "Estimate: 6.625% NJ sales tax on $34,080 is about $2,258, plus an estimated $400 to $600 for NJ title, registration and doc fees. No NJ 0.4% luxury surcharge because the price is under $45,000.",
+    "packages": [
+      "Convenience Package",
+      "Heated front seats",
+      "Sunroof",
+      "Power liftgate",
+      "Live Cockpit Pro with navigation",
+      "Blind-spot detection",
+      "Front and rear parking sensors",
+      "18 in wheels",
+      "No M Sport or Harman Kardon listed"
+    ],
+    "harmanKardon": "Not listed",
+    "mSport": "Not listed",
+    "warranty": [
+      "Not BMW CPO. Carvana does not sell BMW Certified Pre-Owned cars.",
+      "Carvana 100-day / 4,189-mile limited warranty, plus a 7-day return window.",
+      "BMW 4-year / 50,000-mile factory warranty may have some time left, but that depends on the original in-service date, which is not listed. A 2023 is the oldest car here, so it has the least factory cover of the 10. Check by VIN with BMW."
+    ],
+    "history": [
+      "No reported accidents",
+      "Prior use: Lease (not rental)",
+      "1 key only"
+    ],
+    "flags": [],
+    "activity": "Price dropped from $33,990 to $33,590.",
+    "notes": "Compared with the two cleanest CPO picks (Brooklyn and Tulley), it is roughly $5,500 to $6,000 less in estimated OTD. Trade-offs: pre-LCI 2023, no extra BMW CPO year, no Harman Kardon, and only one key.",
+    "vin": "WBA73AV00PFM95230",
+    "url": "https://www.carvana.com/vehicle/4938182",
+    "urlLabel": "Carvana",
+    "photos": [
+      {
+        "src": "photos/carvana-4938182/01.jpg",
+        "thumb": "photos/carvana-4938182/t/01.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 1 of 9",
+        "fit": "contain"
+      },
+      {
+        "src": "photos/carvana-4938182/02.jpg",
+        "thumb": "photos/carvana-4938182/t/02.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 2 of 9",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/carvana-4938182/03.jpg",
+        "thumb": "photos/carvana-4938182/t/03.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 3 of 9",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/carvana-4938182/04.jpg",
+        "thumb": "photos/carvana-4938182/t/04.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 4 of 9",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/carvana-4938182/05.jpg",
+        "thumb": "photos/carvana-4938182/t/05.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 5 of 9",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/carvana-4938182/06.jpg",
+        "thumb": "photos/carvana-4938182/t/06.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 6 of 9",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/carvana-4938182/07.jpg",
+        "thumb": "photos/carvana-4938182/t/07.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 7 of 9",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/carvana-4938182/08.jpg",
+        "thumb": "photos/carvana-4938182/t/08.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 8 of 9",
+        "fit": "cover"
+      },
+      {
+        "src": "photos/carvana-4938182/09.jpg",
+        "thumb": "photos/carvana-4938182/t/09.jpg",
+        "alt": "2023 BMW 430i xDrive Gran Coupe, photo 9 of 9",
+        "fit": "cover"
+      }
+    ],
+    "lci": "pre-LCI"
+  }
+]
