@@ -260,7 +260,7 @@ function slide(o){
   h+='<p class="seller">'+esc(o.dealer)+', '+esc(o.location)+'. '+esc(o.distance)+'.</p>';
   h+='<div class="actions"><button type="button" class="act star" data-act="star" data-id="'+esc(o.id)+'"></button><button type="button" class="act pass" data-act="pass" data-id="'+esc(o.id)+'"></button><button type="button" class="act ho" data-act="handoff" data-id="'+esc(o.id)+'">Copy Handoff</button></div>';
   h+='<div class="prices"><div class="pbox"><div class="plabel">Asking price</div><div class="pval">'+usd(o.asking)+(o.askWas?'<s>'+usd(o.askWas)+'</s>':'')+'</div><div class="psub">'+esc(o.askNote||'')+'</div></div>';
-  h+='<div class="pbox est"><div class="plabel">Est. NJ OTD (estimate)</div><div class="pval">'+otdText(o)+'</div><div class="psub">Estimate, not a quote</div></div></div>';
+  h+='<div class="pbox est"><div class="plabel">'+(o.otdQuote?'NJ OTD (dealer quote)':'Est. NJ OTD (estimate)')+'</div><div class="pval">'+(o.otdQuote?usd(o.otd):otdText(o))+'</div><div class="psub">'+(o.otdQuote?'Written quote '+esc(o.otdQuote)+', not binding':'Estimate, not a quote')+'</div></div></div>';
   h+='<p class="fine">Est. payment (estimate): '+payText(o)+', $10k down, 60 months, $20 per $1k rule, no rate quoted. '+esc(o.otdNote||'')+'</p>';
   if(o.flags&&o.flags.length)h+='<div class="callout"><b>Check before you go further</b>'+ul(o.flags)+'</div>';
   h+='<div class="stats">';

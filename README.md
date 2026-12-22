@@ -24,3 +24,4 @@ These make the comparison more exact. Without them, the page falls back to an as
 - `inService`: month the warranty started, like "2026-02"
 - `blackTrim`: "Yes" or "No", checked against the photos
 - `alert`: short warning shown at the top of the head to head
+- `otdQuote`: date of a written dealer quote, like "12/22/26". Use it only when `otd` is that quote, so the card stops calling it an estimate

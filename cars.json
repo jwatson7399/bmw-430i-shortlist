@@ -1750,7 +1750,8 @@
     ],
     "lci": "LCI refresh",
     "rank": 8,
-    "askWas": 47640
+    "askWas": 47640,
+    "otdQuote": "12/22/26"
   },
   {
     "id": "allentown-2026",
