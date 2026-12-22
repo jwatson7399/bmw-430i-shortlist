@@ -1503,11 +1503,11 @@
     "drive": "xDrive",
     "ext": "Black Sapphire Metallic",
     "int": "Cognac Perforated Sensatec",
-    "asking": 47640,
-    "askNote": "Market price $47,640 plus $799 dealer fees = $48,439 total before tax.",
-    "otd": 51842,
-    "payment": 837,
-    "otdNote": "Dealer quote dated 12/22/26: $47,640 price, $799 documentation fee, $3,210.27 tax, $192.87 license and fees, $51,842.14 total. No add-ons. Payment is an estimate after $10,000 down.",
+    "asking": 47140,
+    "askNote": "Negotiated price on the dealer quote, $500 below the listing. Plus $799 documentation fee = $47,939 before tax.",
+    "otd": 51309,
+    "payment": 826,
+    "otdNote": "Updated dealer quote, 12/22/26: $47,140 price, $799 documentation fee, $3,177.14 tax, $192.87 license and fees, $51,309.01 total. No add-ons. Not binding, and marked good today only. Payment is an estimate after $10,000 down.",
     "packages": [
       "M Sport Package (M sport suspension, variable sport steering, 19 in wheels)",
       "Extended Shadowline Trim and Shadowline exterior trim (window sticker)",
@@ -1749,7 +1749,8 @@
       }
     ],
     "lci": "LCI refresh",
-    "rank": 8
+    "rank": 8,
+    "askWas": 47640
   },
   {
     "id": "allentown-2026",
