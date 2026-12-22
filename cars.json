@@ -1260,9 +1260,9 @@
     "int": "Tacora Red",
     "asking": 47010,
     "askNote": "Cars.com price. Motoria shows $49,988.",
-    "otd": 50833,
-    "payment": 817,
-    "otdNote": "Assumes a $300 doc fee and includes the NJ 0.4% luxury surcharge estimate.",
+    "otd": 50645,
+    "payment": 813,
+    "otdNote": "Estimate. Assumes a $300 doc fee, plus about $200 for title and registration.",
     "packages": [
       "Packages not listed"
     ],
@@ -1531,15 +1531,17 @@
       "No accidents per Carfax 12/22/26",
       "1 owner",
       "No open recalls per Carfax 12/22/26",
-      "Former dealer loaner, which is the corporate fleet use on Carfax. The dealer says no damage or repairs (verbal).",
+      "Former dealer loaner, which is the corporate fleet use on Carfax. No accident reported.",
       "2 keys",
-      "BMW checklist 10/8/26 shows 8,607 mi"
+      "BMW checklist 10/8/26 shows 8,607 mi",
+      "Tires: 4 mm above the wear bars on all four on 10/8/26. The dealer says 6 to 7, probably in 32nds of an inch (Unconfirmed).",
+      "Brakes, engine, transmission, suspension and road test all passed the BMW checklist"
     ],
     "flags": [
-      "Former dealer loaner, so it had many short-term drivers. Ask for the service records.",
-      "Tires measured 4 mm on all four on 10/8/26 (checklist minimum is 3 mm), so plan on a new set sooner.",
-      "The checklist shows an oil service due by 12/1/2026. Confirm it has been done.",
-      "Only 2 pages of the BMW checklist were provided. Ask for the full signed copy."
+      "Former dealer loaner, so it had many short-term drivers.",
+      "BMW checklist (10/8/26) marked the rear bumper as not meeting certified requirements: scuffs below the trunk. The dealer says it was fixed (verbal). Ask for the repair record.",
+      "Sunroof and navigation checks are blank on the checklist, and the signed approval page was not included.",
+      "Oil service was shown as due by 12/1/2026. The dealer says it has been done (verbal). Ask for the service record."
     ],
     "activity": "visor.vin shows 383 days since first listed (first listed 12/4/2025 at $61,189), with 15 price changes, latest -$348 on 12/16/26 to $48,439. Stock WL96756.",
     "notes": "Matches first-choice spec: 2025 or newer, black, factory black trim. Over the $43,000 target. Original sticker $60,490. Photos are the listing photos from visor.vin for this VIN; the door-jamb photo shows VIN WBA33FB03TFV96756.",
@@ -1765,9 +1767,9 @@
     "int": "Cognac",
     "asking": 49946,
     "askNote": "Listing price, after 4 price drops",
-    "otd": 53655,
-    "payment": 873,
-    "otdNote": "Includes the NJ 0.4% luxury surcharge estimate (asking price is over $45,000).",
+    "otd": 53455,
+    "payment": 869,
+    "otdNote": "Estimate. Includes about $200 for title and registration.",
     "packages": [
       "Harman Kardon surround sound",
       "Premium Package",
