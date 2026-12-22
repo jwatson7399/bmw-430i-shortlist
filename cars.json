@@ -1244,57 +1244,8 @@
     "lci": "pre-LCI"
   },
   {
-    "id": "huntington-2024",
-    "rank": 7,
-    "source": "cpo",
-    "status": "flag",
-    "flagLabel": "Price and availability unclear",
-    "year": 2024,
-    "title": "2024 BMW 430i xDrive Gran Coupe",
-    "dealer": "Habberstad BMW of Huntington",
-    "location": "Huntington Station, NY",
-    "distance": "37 mi from Jersey City",
-    "miles": 14865,
-    "drive": "xDrive",
-    "ext": "Black Sapphire",
-    "int": "Not listed",
-    "asking": 46000,
-    "askNote": "Cars.com price",
-    "otd": 49619,
-    "payment": 792,
-    "otdNote": "Includes the NJ 0.4% luxury surcharge estimate (asking price is over $45,000).",
-    "packages": [
-      "Not listed on Cars.com",
-      "A dealer-feed page for the same VIN lists Premium and Parking Assistance packages and a Cognac interior"
-    ],
-    "harmanKardon": "Not listed",
-    "mSport": "Not listed",
-    "warranty": [
-      "Cars.com lists it as Certified, but the dealer page says Used. Confirm CPO status in writing.",
-      "If it is CPO: est. BMW factory cover (4 years / 50,000 miles) to about Jun 2028, CPO year (unlimited miles) to about Jun 2029. The in-service date is not listed, so these dates are estimates."
-    ],
-    "history": [
-      "No accidents reported",
-      "1 owner",
-      "Personal use",
-      "No open recalls"
-    ],
-    "flags": [
-      "A dealer-feed page for this VIN (autobypayment.com, 14,868 mi) shows $37,995 and calls it Used, versus $46,000 Certified on Cars.com.",
-      "Carfax shows a listing for this VIN removed 12/12/26. Confirm the price and that it is still for sale."
-    ],
-    "activity": "Not listed on Cars.com. The dealer-feed page shows 19 days on the lot.",
-    "notes": "Over the $43k target, and availability is uncertain. The link goes to a Cars.com search page, so find the car by VIN.",
-    "vin": "WBA73AV08RFT43683",
-    "url": "https://www.cars.com/shopping/bmw-430_gran_coupe-2024/brooklyn-ny/",
-    "urlLabel": "Cars.com search",
-    "urlNote": "This link opens a Cars.com search page. Find the car by VIN.",
-    "photos": [],
-    "lci": "pre-LCI"
-  },
-  {
     "id": "reading-2026",
-    "rank": 8,
+    "rank": 7,
     "source": "cpo",
     "status": "flag",
     "flagLabel": "Prior use + price differs",
@@ -1534,51 +1485,6 @@
         "fit": "cover"
       }
     ],
-    "lci": "LCI refresh"
-  },
-  {
-    "id": "smithtown-2025",
-    "rank": 9,
-    "source": "cpo",
-    "status": "clean",
-    "year": 2025,
-    "title": "2025 BMW 430i Gran Coupe (xDrive per VIN)",
-    "dealer": "Competition BMW of Smithtown",
-    "location": "Saint James, NY",
-    "distance": "48 mi from Jersey City",
-    "miles": 9877,
-    "drive": "xDrive (per VIN)",
-    "ext": "Brooklyn Grey",
-    "int": "Not listed",
-    "asking": 47611,
-    "askNote": "Cars.com price",
-    "otd": 51343,
-    "payment": 827,
-    "otdNote": "Includes the NJ 0.4% luxury surcharge estimate (asking price is over $45,000).",
-    "packages": [
-      "Packages not listed"
-    ],
-    "harmanKardon": "Not listed",
-    "mSport": "Not listed",
-    "warranty": [
-      "BMW Certified Pre-Owned (CPO). The ad does not list the in-service date, so every date below is an estimate.",
-      "Est. BMW factory cover (4 years / 50,000 miles) runs to about Jun 2029 (4-year limit).",
-      "Est. CPO extension (1 more year, unlimited miles) runs to about Jun 2030, roughly 40 months from a Feb 2027 purchase."
-    ],
-    "history": [
-      "No accidents reported",
-      "Multiple owners",
-      "Personal use only",
-      "No open recalls"
-    ],
-    "flags": [],
-    "activity": "Not listed.",
-    "notes": "Priced like a 2026 even though it is a 2025. The link goes to a Cars.com search page, so find the car by VIN.",
-    "vin": "WBA33FB09SFU52899",
-    "url": "https://www.cars.com/shopping/bmw-430_gran_coupe-2025/brooklyn-ny/",
-    "urlLabel": "Cars.com search",
-    "urlNote": "This link opens a Cars.com search page. Find the car by VIN.",
-    "photos": [],
     "lci": "LCI refresh"
   },
   {
@@ -1837,11 +1743,11 @@
       }
     ],
     "lci": "LCI refresh",
-    "rank": 10
+    "rank": 8
   },
   {
     "id": "allentown-2026",
-    "rank": 11,
+    "rank": 9,
     "source": "cpo",
     "status": "clean",
     "year": 2026,
@@ -2072,7 +1978,7 @@
   },
   {
     "id": "carvana-4938182",
-    "rank": 12,
+    "rank": 10,
     "source": "carvana",
     "status": "clean",
     "isNew": true,

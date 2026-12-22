@@ -544,12 +544,12 @@ function showLoadError(msg){
   var tr=$('track');
   if(tr)tr.innerHTML='<div style="padding:24px;max-width:520px;margin:24px auto;color:#eaeff5"><h2>Could not load shortlist data</h2><p style="color:#98a7b8;margin-top:8px">'+esc(msg||'Failed to fetch cars.json.')+'</p></div>';
 }
-fetch('./cars.json')
+fetch('./cars.json',{cache:'no-cache'})
   .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status+' loading cars.json');return r.json();})
   .then(start)
   .catch(function(err){showLoadError(err&&err.message?err.message:'Failed to load cars.json');});
 })();
 </script>
-<script src="compare.js"></script>
+<script src="compare.js?v=20261222c"></script>
 </body>
 </html>

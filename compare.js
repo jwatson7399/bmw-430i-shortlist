@@ -29,7 +29,6 @@ var EXTRA={
   'wideworld-2024':{inService:'2024-04',blackTrim:'Yes'},
   'turnersville-2026':{inService:'2026-02',blackTrim:'Yes'},
   'reading-2026':{blackTrim:'No',color:'Skyscraper Grey'},
-  'smithtown-2025':{blackTrim:'Yes',mSport:'Yes',alert:'It may be sold. The dealer site does not list this VIN, but Cars.com still does (checked Dec 22).'},
   'passport-2024':{blackTrim:'No'},
   'brooklyn-2024':{blackTrim:'No'},
   'atlanticcity-2024':{blackTrim:'No'},
@@ -128,7 +127,7 @@ st.textContent=
 '.vs>div{min-width:0}.vs select{width:100%;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--tx);font-family:inherit;font-size:16px;font-weight:700;padding:0 8px}'+
 '.vp{display:grid;grid-template-columns:1fr 1fr;gap:10px}.vpc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);min-width:0}.vpc>button{flex:1;display:flex;flex-direction:column;align-items:stretch;padding:0;border:0;background:none;text-align:left;min-width:0}'+
 '.hg{position:relative}.hgt{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:#0a0e13}.hgt::-webkit-scrollbar{display:none}.hgt:focus-visible{outline:2px solid var(--blue,#5aa9ff);outline-offset:-2px}'+
-'.vp .hgt img{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;cursor:zoom-in}'+
+'.hgt{width:100%;aspect-ratio:3/2}.hgs{flex:0 0 100%;width:100%;height:100%;overflow:hidden;scroll-snap-align:center;scroll-snap-stop:always;cursor:zoom-in}.vp .hgs img{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover}'+
 '.vp .hgc{position:absolute;left:8px;top:8px;padding:3px 8px;border-radius:99px;background:rgba(5,8,11,.72);color:#fff;font-size:12px;font-weight:700;pointer-events:none}'+
 '.hgn{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:48px;border:0;background:rgba(5,8,11,.55);color:#fff;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0 0 4px}.hgn.l{left:0;border-radius:0 10px 10px 0}.hgn.r{right:0;border-radius:10px 0 0 10px}'+
 '.vp img,.vp .np{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/2;object-fit:cover;background:#0a0e13;color:var(--mut);font-size:13px}'+
@@ -220,7 +219,7 @@ function duel(){
   var x=calc(A),y=calc(B),na=esc(shortName(A)),nb=esc(shortName(B)),s=S.set,d=Math.abs(x.all-y.all),lo=x.all<y.all,yrs=s.term/12;
   function opts(id){return CARS.map(function(c){return '<option value="'+esc(c.id)+'"'+(c.id===id?' selected':'')+'>'+esc(shortName(c))+'</option>';}).join('');}
   function pic(c){var ps=c.photos||[],n=ps.length,k=Math.min(POS[c.id]||0,Math.max(0,n-1));
-    var top=n?'<div class="hg" data-id="'+esc(c.id)+'" data-i="'+k+'" data-n="'+n+'"><div class="hgt" tabindex="0" role="group" aria-label="'+esc(shortName(c))+' photos, swipe to see more">'+ps.map(function(p,q){return '<img alt="'+esc(p.alt||shortName(c)+' photo '+(q+1))+'" data-src="'+esc(p.src)+'" data-hg="full" draggable="false">';}).join('')+'</div><span class="hgc">'+(k+1)+' / '+n+'</span>'+(n>1?'<button type="button" class="hgn l" data-hg="prev" aria-label="Previous '+esc(shortName(c))+' photo">&lsaquo;</button><button type="button" class="hgn r" data-hg="next" aria-label="Next '+esc(shortName(c))+' photo">&rsaquo;</button>':'')+'</div>'
+    var top=n?'<div class="hg" data-id="'+esc(c.id)+'" data-i="'+k+'" data-n="'+n+'"><div class="hgt" tabindex="0" role="group" aria-label="'+esc(shortName(c))+' photos, swipe to see more">'+ps.map(function(p,q){return '<div class="hgs" data-hg="full"><img alt="'+esc(p.alt||shortName(c)+' photo '+(q+1))+'" data-src="'+esc(p.src)+'" draggable="false"></div>';}).join('')+'</div><span class="hgc">'+(k+1)+' / '+n+'</span>'+(n>1?'<button type="button" class="hgn l" data-hg="prev" aria-label="Previous '+esc(shortName(c))+' photo">&lsaquo;</button><button type="button" class="hgn r" data-hg="next" aria-label="Next '+esc(shortName(c))+' photo">&rsaquo;</button>':'')+'</div>'
       :'<div class="np">'+(c===BASE?'New car baseline':'No photo')+'</div>';
     return '<div class="vpc">'+top+'<button type="button" data-mc="car" data-id="'+esc(c.id)+'"><span><b>'+esc(color(c))+'</b>'+(c===BASE?'Baseline, no card':esc(c.int)+' interior, '+num(c.miles)+' mi<br>See full details')+'</span></button></div>';}
   var hh=196/Math.max(x.all,y.all);

@@ -12,6 +12,8 @@ This repo and its history are public. Never add names, loan offers, income, insu
 | photos/ | Listing photos, one folder per car id |
 
 ## Rules
+- Every car needs real listing photos of that exact VIN. If none can be found, leave the car off the page.
+- When compare.js changes, change the number after `compare.js?v=` in index.html so browsers load the new copy.
 - Pull the latest main before every edit. Change only what is needed.
 - Log each change in the Agent Log.
 - Label estimates and unconfirmed facts. No em dashes.
