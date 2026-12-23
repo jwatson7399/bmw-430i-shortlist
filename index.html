@@ -11,13 +11,18 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
-<style>.bar{padding-bottom:8px}.hostpad{flex:none;height:58px;padding:6px 14px 0;font-size:11px;color:#6f7f90;background:#0b1016}</style>
+<script>
+/* iPhone Home Screen apps report a height that leaves out the bottom of the screen, so use the real screen height there. */
+(function(){function fit(){var full=window.navigator.standalone===true&&window.innerWidth===screen.width&&screen.height>screen.width;
+document.documentElement.style.setProperty('--apph',full?screen.height+'px':'100dvh');}
+fit();window.addEventListener('resize',fit);window.addEventListener('orientationchange',function(){setTimeout(fit,250);});})();
+</script>
 <title>BMW 430i Gran Coupe options</title>
 <style>
 :root{--bg:#0e1319;--panel:#161d26;--panel2:#1e2833;--line:#2b3744;--tx:#eaeff5;--mut:#98a7b8;--acc:#5aa9ff;--ok:#43d19e;--warn:#f6b73c;--gold:#ffd25a;--r:18px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
-body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden;padding-top:env(safe-area-inset-top)}
+html,body{margin:0;height:100vh;height:var(--apph,100dvh);background:var(--bg);color:var(--tx);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{display:flex;flex-direction:column;height:100vh;height:var(--apph,100dvh);overflow:hidden;padding-top:env(safe-area-inset-top)}
 button{font:inherit;color:inherit;cursor:pointer}
 h1,h2,h3,p,ul{margin:0}
 .top{flex:none;padding:8px 14px 0}
@@ -115,7 +120,7 @@ h1,h2,h3,p,ul{margin:0}
 .foot{margin:18px 14px 0;font-size:12px;color:var(--mut)}
 .foot summary{cursor:pointer;color:var(--tx);padding:6px 0}
 .foot p{margin-top:6px}
-.bar{flex:none;display:flex;align-items:center;gap:8px;padding:6px 14px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#0b1016}
+.bar{flex:none;display:flex;align-items:center;gap:8px;padding:6px 14px max(8px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#0b1016}
 .nav{flex:none;width:52px;height:46px;border-radius:14px;border:1px solid var(--line);background:var(--panel);font-size:22px;font-weight:700}
 .nav:disabled{opacity:.3}
 .mid{flex:1;text-align:center;min-width:0}
@@ -157,6 +162,18 @@ h1,h2,h3,p,ul{margin:0}
 .cbox .r{display:flex;gap:10px;margin-top:10px}
 .cbox button{flex:1;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);font-weight:700}
 [hidden]{display:none!important}
+.lb{bottom:auto;height:var(--apph,100dvh)}
+.b.rank.mine{background:var(--gold);border-color:var(--gold);color:#2a2000}
+.t3{width:100%;min-height:44px;margin:4px 0 0;border-radius:14px;border:1px solid var(--line);background:transparent;font-weight:700;font-size:15px;color:var(--gold)}
+.pill.t3p{color:var(--gold);border-color:#6b5a22}
+.t3s{position:fixed;left:0;right:0;top:0;height:var(--apph,100dvh);z-index:250;background:rgba(4,7,10,.66);display:flex;align-items:flex-end;justify-content:center}
+.t3s[hidden]{display:none}
+.t3s>div{width:100%;max-width:560px;background:var(--panel);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:18px 16px max(18px,calc(env(safe-area-inset-bottom) + 8px))}
+.t3s h2{font-size:19px}.t3s p{font-size:13px;color:var(--mut);margin:4px 0 12px}
+.t3s label{display:flex;align-items:center;gap:12px;margin-bottom:10px;font-weight:800;font-size:17px}.t3s label span{width:30px;color:var(--gold)}
+.t3s select{flex:1;min-width:0;min-height:48px;font-family:inherit;font-size:16px;font-weight:600;color:var(--tx);background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:0 10px}
+.t3s .r{display:flex;gap:10px;margin-top:6px}.t3s .r button{flex:1;min-height:50px;border-radius:14px;border:1px solid var(--line);background:var(--panel2);font-weight:800;font-size:16px}.t3s .r .go{background:var(--acc);border-color:var(--acc);color:#04121f}
+@media (min-width:700px){.t3s{align-items:center}.t3s>div{border-radius:20px;padding-bottom:18px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
@@ -186,7 +203,6 @@ h1,h2,h3,p,ul{margin:0}
   <div class="mid"><div class="count" id="count"></div><div class="dots" id="dots"></div></div>
   <button class="nav" id="next" type="button" aria-label="Next car">&rsaquo;</button>
 </footer>
-<div class="hostpad" aria-hidden="true">Prices, OTD and payments are estimates, not quotes.</div>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
   <div class="lbtop"><span class="lbcnt" id="lbcnt"></span><span class="lbtitle" id="lbtitle"></span><button class="lbclose" id="lbclose" type="button" aria-label="Close photos">&times;</button></div>
   <div class="lbtrack" id="lbtrack"></div>
@@ -195,6 +211,7 @@ h1,h2,h3,p,ul{margin:0}
   <div class="lbfoot"></div>
 </div>
 <div class="cbox" id="cbox" hidden><div><p class="fine" style="margin:0 0 8px">Copy did not work automatically. Touch and hold in the box, choose Select All, then Copy.</p><textarea id="cbtext" readonly></textarea><div class="r"><button type="button" id="cbsel">Select all</button><button type="button" id="cbclose">Close</button></div></div></div>
+<div class="t3s" id="t3s" hidden role="dialog" aria-modal="true" aria-labelledby="t3h"><div><h2 id="t3h">My top 3</h2><p>These open first, in this order. Saved on this device.</p><div id="t3f"></div><div class="r"><button type="button" data-act="t3clear">Clear</button><button type="button" class="go" data-act="t3save">Save</button></div></div></div>
 <div class="toast" id="toast" hidden></div>
 <noscript><p style="padding:20px">This page needs JavaScript to show the cars.</p></noscript>
 <script type="application/json" id="meta">{"updated": "Dec 22, 2026"}</script>
@@ -204,8 +221,8 @@ h1,h2,h3,p,ul{margin:0}
 var DATA=[];
 var META=JSON.parse(document.getElementById('meta').textContent);
 var KEY='bmw430i.shortlist.v1';
-var state={starred:{},passed:{}};
-try{var s=JSON.parse(localStorage.getItem(KEY)||'{}');if(s.starred)state.starred=s.starred;if(s.passed)state.passed=s.passed;}catch(e){}
+var state={starred:{},passed:{},top:[]};
+try{var s=JSON.parse(localStorage.getItem(KEY)||'{}');if(s.starred)state.starred=s.starred;if(s.passed)state.passed=s.passed;if(Array.isArray(s.top))state.top=s.top.slice(0,3);}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function usd(n){return '$'+Number(n).toLocaleString('en-US');}
@@ -255,10 +272,10 @@ function galleryHTML(o){
 }
 function slide(o){
   var h='<article class="slide" data-id="'+esc(o.id)+'"><div class="scroll">'+galleryHTML(o)+'<div class="body">';
-  h+='<div class="badges"><span class="b rank">#'+o.rank+'</span>'+srcBadge(o)+statusBadge(o)+(o.isNew?'<span class="b new">'+(o.newLabel||'New Dec 19')+'</span>':'')+budgetBadge(o)+'</div>';
+  h+='<div class="badges">'+rankBadge(o)+srcBadge(o)+statusBadge(o)+(o.isNew?'<span class="b new">'+(o.newLabel||'New Dec 19')+'</span>':'')+budgetBadge(o)+'</div>';
   h+='<h2 class="card-title">'+esc(o.title)+'</h2>';
   h+='<p class="seller">'+esc(o.dealer)+', '+esc(o.location)+'. '+esc(o.distance)+'.</p>';
-  h+='<div class="actions"><button type="button" class="act star" data-act="star" data-id="'+esc(o.id)+'"></button><button type="button" class="act pass" data-act="pass" data-id="'+esc(o.id)+'"></button><button type="button" class="act ho" data-act="handoff" data-id="'+esc(o.id)+'">Copy Handoff</button></div>';
+  h+='<div class="actions"><button type="button" class="act star" data-act="star" data-id="'+esc(o.id)+'"></button><button type="button" class="act pass" data-act="pass" data-id="'+esc(o.id)+'"></button><button type="button" class="act ho" data-act="handoff" data-id="'+esc(o.id)+'">Copy Handoff</button></div><button type="button" class="t3" data-act="t3" data-id="'+esc(o.id)+'">'+(topPos(o.id)?'My #'+topPos(o.id)+' pick. Change':'Add to my top 3')+'</button>';
   h+='<div class="prices"><div class="pbox"><div class="plabel">Asking price</div><div class="pval">'+usd(o.asking)+(o.askWas?'<s>'+usd(o.askWas)+'</s>':'')+'</div><div class="psub">'+esc(o.askNote||'')+'</div></div>';
   h+='<div class="pbox est"><div class="plabel">'+(o.otdQuote?'NJ OTD (dealer quote)':'Est. NJ OTD (estimate)')+'</div><div class="pval">'+(o.otdQuote?usd(o.otd):otdText(o))+'</div><div class="psub">'+(o.otdQuote?'Written quote '+esc(o.otdQuote)+', not binding':'Estimate, not a quote')+'</div></div></div>';
   h+='<p class="fine">Est. payment (estimate): '+payText(o)+', $10k down, 60 months, $20 per $1k rule, no rate quoted. '+esc(o.otdNote||'')+'</p>';
@@ -282,15 +299,36 @@ function slide(o){
 function rowHTML(o,i){
   var t=(o.photos&&o.photos.length)?'<img loading="lazy" alt="" src="'+o.photos[0].thumb+'">':'No photo';
   var pc=o.photosTotal||(o.photos||[]).length;
-  return '<button type="button" class="row" data-act="open" data-i="'+i+'"><div class="thumb">'+t+'</div><div class="rinfo"><div class="rt">'+(state.starred[o.id]?'&#9733; ':'')+esc(o.title)+'</div><div class="rs">'+esc(o.dealer)+', '+esc(o.location)+(pc?' &bull; '+pc+' photos':'')+'</div><div class="rp"><b>'+usd(o.asking)+'</b> asking &bull; '+Number(o.miles).toLocaleString('en-US')+' mi &bull; est. OTD '+otdText(o)+'</div><div class="rb"><span class="b rank">#'+o.rank+'</span>'+srcBadge(o)+statusBadge(o)+'</div></div></button>';
+  return '<button type="button" class="row" data-act="open" data-i="'+i+'"><div class="thumb">'+t+'</div><div class="rinfo"><div class="rt">'+(state.starred[o.id]?'&#9733; ':'')+esc(o.title)+'</div><div class="rs">'+esc(o.dealer)+', '+esc(o.location)+(pc?' &bull; '+pc+' photos':'')+'</div><div class="rp"><b>'+usd(o.asking)+'</b> asking &bull; '+Number(o.miles).toLocaleString('en-US')+' mi &bull; est. OTD '+otdText(o)+'</div><div class="rb">'+rankBadge(o)+srcBadge(o)+statusBadge(o)+'</div></div></button>';
 }
 function emptyMsg(){
   var m={starred:'Nothing starred yet. Tap Star on a car to keep it here.',passed:'No passed cars.',clean:'No clean picks right now.'}[cur]||'No cars match this filter.';
   return '<div class="empty">'+esc(m)+'</div>';
 }
 function renderPills(){
-  $('pills').innerHTML=FILTERS.map(function(f){return '<button type="button" class="pill'+(cur===f[0]?' on':'')+'" data-act="filter" data-f="'+f[0]+'">'+f[1]+' ('+count(f[0])+')</button>';}).join('');
+  $('pills').innerHTML=FILTERS.map(function(f){return '<button type="button" class="pill'+(cur===f[0]?' on':'')+'" data-act="filter" data-f="'+f[0]+'">'+f[1]+' ('+count(f[0])+')</button>'+(f[0]==='all'?'<button type="button" class="pill t3p" data-act="t3">'+(topList().length?'My top '+topList().length:'Pick my top 3')+'</button>':'');}).join('');
 }
+/* ---------- my top 3: saved on this device, shown first ---------- */
+function topList(){return state.top.filter(function(id){return !!byId(id);});}
+function topPos(id){return topList().indexOf(id)+1;}
+function ordered(a){var t=topList();function k(o){var i=t.indexOf(o.id);return i<0?100+Number(o.rank||0):i;}return a.slice().sort(function(x,y){return k(x)-k(y);});}
+function carName(o){return o.year+' '+(o.dealer||'').replace(/ \(.*$/,'')+', '+usd(o.asking);}
+function rankBadge(o){var n=topPos(o.id);return n?'<span class="b rank mine">My #'+n+'</span>':'';}
+var t3from=null;
+function openTop(id){
+  var t=topList();t3from=document.activeElement;
+  if(id&&t.indexOf(id)<0&&t.length<3)t.push(id);
+  $('t3f').innerHTML=[0,1,2].map(function(n){return '<label><span>#'+(n+1)+'</span><select data-t3="'+n+'" aria-label="Number '+(n+1)+'"><option value="">None</option>'+ordered(DATA).map(function(o){return '<option value="'+esc(o.id)+'"'+(t[n]===o.id?' selected':'')+'>'+esc(carName(o))+'</option>';}).join('')+'</select></label>';}).join('');
+  $('toast').hidden=true;$('t3s').hidden=false;
+}
+function closeTop(){$('t3s').hidden=true;if(t3from&&t3from.isConnected)t3from.focus({preventScroll:true});}
+function saveTop(list){
+  state.top=list.filter(function(id,i){return id&&list.indexOf(id)===i;});save();closeTop();
+  cur='all';applyFilter(null);
+  toast(state.top.length?'Top '+state.top.length+' saved':'Top 3 cleared',null,1800);
+}
+$('t3s').addEventListener('change',function(e){var s=e.target;if(!s.value)return;[].forEach.call($('t3f').querySelectorAll('select'),function(x){if(x!==s&&x.value===s.value)x.value='';});});
+$('t3s').addEventListener('click',function(e){if(e.target===$('t3s'))closeTop();});
 function stop(e){e.stopPropagation();}
 function renderTrack(){
   $('track').innerHTML=visible.length?visible.map(slide).join(''):emptyMsg();
@@ -317,14 +355,14 @@ function goTo(i,smooth){
 }
 function updateNav(){
   var n=visible.length;
-  $('count').textContent=n?((idx+1)+' of '+n):'0 cars';
+  $('count').textContent=n?((idx+1)+' of '+n+(topPos(visible[idx].id)?' (my #'+topPos(visible[idx].id)+')':'')):'0 cars';
   $('prev').disabled=idx<=0;$('next').disabled=idx>=n-1;
   var d='';
   if(n>1&&n<=14)visible.forEach(function(o,k){d+='<button type="button" class="dot'+(k===idx?' on':'')+(state.starred[o.id]?' st':'')+'" data-act="dot" data-i="'+k+'" aria-label="Go to car '+(k+1)+'"><i></i></button>';});
   $('dots').innerHTML=d;
 }
 function applyFilter(keepId){
-  visible=DATA.filter(function(o){return match(o,cur);});
+  visible=ordered(DATA.filter(function(o){return match(o,cur);}));
   idx=0;
   if(keepId){for(var i=0;i<visible.length;i++)if(visible[i].id===keepId)idx=i;}
   renderPills();renderTrack();
@@ -489,6 +527,9 @@ document.addEventListener('click',function(e){
   if(!el)return;
   var act=el.getAttribute('data-act');
   if(act==='filter'){cur=el.getAttribute('data-f');var keep=visible[idx]&&visible[idx].id;applyFilter(keep);return;}
+  if(act==='t3'){openTop(el.getAttribute('data-id'));return;}
+  if(act==='t3clear'){saveTop([]);return;}
+  if(act==='t3save'){saveTop([].map.call($('t3f').querySelectorAll('select'),function(s){return s.value;}));return;}
   if(act==='star'){toggleStar(el.getAttribute('data-id'));return;}
   if(act==='pass'){togglePass(el.getAttribute('data-id'));return;}
   if(act==='copy'){var vo=el.textContent;copyText(el.getAttribute('data-vin'),function(ok){if(ok){flash(el,'Copied',vo);toast('VIN copied',null,1800);}});return;}
@@ -525,6 +566,7 @@ document.addEventListener('keydown',function(e){
     else if(e.key==='ArrowLeft'){lbScrollTo((lb.i-1+n)%n,true);e.preventDefault();}
     return;
   }
+  if(!$('t3s').hidden){if(e.key==='Escape')closeTop();return;}
   if(!$('cbox').hidden){if(e.key==='Escape')$('cbox').hidden=true;return;}
   if(view!=='card')return;
   if(e.key==='ArrowRight'){goTo(idx+1,true);e.preventDefault();}
